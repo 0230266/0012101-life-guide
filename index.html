@@ -1,0 +1,2445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>各年龄段 · 高性价比人生指南</title>
+<meta name="description" content="按 12–18、19–25、26–30、31–40、41–50、51–60、61–70、70+ 分成 7 个阶段，共 83 条高性价比建议。每条写清花掉什么、换回什么、证据多硬、不适合谁，附量化速查表、按年龄体检清单、30 秒自测与兜底求助电话。">
+<meta name="theme-color" content="#f4efe4">
+<meta property="og:type" content="article">
+<meta property="og:title" content="各年龄段 · 高性价比人生指南">
+<meta property="og:description" content="83 条分龄建议，每条写清花掉什么、换回什么、证据多硬、不适合谁。附量化速查表、体检清单、30 秒自测与兜底求助。">
+<meta name="author" content="个人整理 · 非医疗建议">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{
+  --paper:#f4efe4;
+  --paper-2:#fbf8f0;
+  --ink:#1e2a23;
+  --muted:#5f6a62;
+  --line:#d9d1c0;
+  --line-strong:#b9ae97;
+  --accent:#bf4727;
+  --green:#2d5642;
+  --gold:#a57a34;
+  --shadow:0 1px 0 rgba(30,42,35,.05), 0 10px 28px -18px rgba(30,42,35,.28);
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:15px;
+  line-height:1.75;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(191,71,39,.06), transparent 32rem),
+    radial-gradient(circle at 88% 22%, rgba(45,86,66,.07), transparent 34rem),
+    repeating-linear-gradient(0deg, rgba(30,42,35,.022) 0 1px, transparent 1px 32px),
+    var(--paper);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none;}
+
+/* ===== 顶部导航 ===== */
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:rgba(244,239,228,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1200px; margin:0 auto;
+  padding:10px 22px 8px;
+  display:flex; align-items:center; gap:16px;
+}
+.brand{
+  display:flex; align-items:center; gap:9px;
+  font-family:var(--serif); font-weight:900; font-size:16px;
+  white-space:nowrap; letter-spacing:.02em; flex:0 0 auto;
+}
+.brand-seal{
+  width:26px; height:26px; border-radius:6px;
+  background:var(--accent); color:#fff;
+  display:inline-flex; align-items:center; justify-content:center;
+  font-family:var(--serif); font-size:15px; font-weight:700;
+  transform:rotate(-4deg);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);
+}
+.age-nav{
+  display:flex; gap:4px; overflow-x:auto; scrollbar-width:none;
+  flex:1 1 auto; padding-bottom:2px;
+}
+.age-nav::-webkit-scrollbar{display:none;}
+.age-nav a{
+  flex:0 0 auto; padding:5px 11px; border-radius:999px;
+  font-size:13px; color:var(--muted); white-space:nowrap;
+  transition:.18s ease;
+}
+.age-nav a:hover{background:rgba(30,42,35,.07); color:var(--ink);}
+.age-nav a.active{background:var(--ink); color:var(--paper-2);}
+
+/* ===== 头图 ===== */
+.hero{
+  max-width:1200px; margin:0 auto;
+  padding:58px 22px 30px;
+  display:grid; grid-template-columns:1.35fr .85fr; gap:40px; align-items:end;
+}
+.eyebrow{
+  font-size:12px; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--accent); font-weight:700; margin-bottom:14px;
+  display:flex; align-items:center; gap:10px;
+}
+.eyebrow::before{content:""; width:26px; height:2px; background:var(--accent); display:inline-block;}
+.hero h1{
+  font-family:var(--serif); font-weight:900;
+  font-size:clamp(34px,5.2vw,62px); line-height:1.18;
+  margin:0 0 18px; letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal; color:var(--accent); position:relative; white-space:nowrap;}
+.hero h1 em::after{
+  content:""; position:absolute; left:0; right:0; bottom:4px; height:9px;
+  background:rgba(191,71,39,.16); z-index:-1; border-radius:2px;
+}
+.hero-lead{
+  font-size:16.5px; color:var(--muted); max-width:40em; margin:0 0 22px;
+}
+.resource-pills{display:flex; flex-wrap:wrap; gap:8px;}
+.resource-pills span{
+  font-size:13px; padding:4px 12px; border:1px solid var(--line-strong);
+  border-radius:999px; background:rgba(251,248,240,.6);
+}
+.hero-side{
+  border-left:2px solid var(--ink);
+  padding:4px 0 4px 22px;
+}
+.hero-side p{margin:0 0 14px; font-size:14px; color:var(--muted);}
+.hero-stats{display:flex; gap:26px; flex-wrap:wrap;}
+.hero-stat strong{
+  display:block; font-family:var(--serif); font-size:34px; line-height:1.1;
+  font-weight:900; color:var(--ink);
+}
+.hero-stat span{font-size:12px; letter-spacing:.08em; color:var(--muted);}
+.howto{
+  margin-top:16px; padding-top:14px; border-top:1px dashed var(--line-strong);
+  font-size:13px; color:var(--muted); line-height:1.8;
+}
+.howto b{color:var(--ink); font-weight:700;}
+
+/* ===== 筛选栏 ===== */
+.toolbar{
+  max-width:1200px; margin:0 auto 8px;
+  padding:14px 22px;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px;
+}
+.filter-group{display:flex; flex-wrap:wrap; gap:6px; flex:1 1 auto;}
+.fbtn{
+  font-family:var(--sans); font-size:13px; cursor:pointer;
+  padding:5px 12px; border-radius:999px;
+  border:1px solid var(--line-strong); background:transparent; color:var(--ink);
+  transition:.15s ease;
+}
+.fbtn:hover{border-color:var(--ink);}
+.fbtn.on{background:var(--green); border-color:var(--green); color:#fff;}
+.filter-count{font-size:12.5px; color:var(--muted); white-space:nowrap;}
+.age-finder{display:flex; align-items:center; gap:6px; white-space:nowrap;}
+.age-finder span{font-size:13px; color:var(--muted);}
+.age-finder input{
+  width:66px; padding:5px 8px; font-size:13px; font-family:var(--sans);
+  border:1px solid var(--line-strong); border-radius:8px;
+  background:var(--paper-2); color:var(--ink); outline:none;
+}
+.age-finder input:focus{border-color:var(--green);}
+.age-finder button{
+  font-family:var(--sans); font-size:13px; cursor:pointer;
+  padding:5px 11px; border-radius:8px; border:1px solid var(--ink);
+  background:var(--ink); color:var(--paper-2);
+}
+.age-finder button:hover{background:var(--green); border-color:var(--green);}
+
+/* ===== 阶段 ===== */
+main{max-width:1200px; margin:0 auto; padding:0 22px 70px;}
+.stage{
+  padding:52px 0 24px;
+  border-bottom:1px dashed var(--line-strong);
+  scroll-margin-top:92px;
+}
+.stage:last-of-type{border-bottom:0;}
+.stage-head{
+  display:flex; gap:20px; align-items:flex-start; margin-bottom:18px;
+}
+.stage-num{
+  font-family:var(--serif); font-weight:900; font-size:46px; line-height:1;
+  color:transparent; -webkit-text-stroke:1.2px var(--line-strong);
+  flex:0 0 auto; padding-top:4px;
+}
+.stage-kicker{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:12.5px; letter-spacing:.12em; color:var(--accent); font-weight:700;
+  margin-bottom:4px;
+}
+.stage-kicker .you-badge{display:none;}
+.stage.you .you-badge{
+  display:inline-block; background:var(--accent); color:#fff;
+  font-size:11px; letter-spacing:.05em; padding:1px 8px; border-radius:999px;
+}
+.stage h2{
+  font-family:var(--serif); font-size:clamp(23px,2.8vw,33px); line-height:1.3;
+  margin:0 0 6px; font-weight:700;
+}
+.stage-thesis{margin:0; color:var(--muted); font-size:15px;}
+.stage.you{
+  background:linear-gradient(90deg, rgba(191,71,39,.06), transparent 70%);
+  border-radius:14px; padding-left:18px; padding-right:18px;
+  box-shadow:inset 3px 0 0 var(--accent);
+}
+.stage-brief{
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px;
+  margin:0 0 22px;
+}
+.brief{
+  border:1px solid var(--line); border-radius:10px;
+  background:rgba(251,248,240,.65);
+  padding:11px 13px;
+}
+.brief b{
+  display:block; font-size:11.5px; letter-spacing:.1em; color:var(--accent);
+  font-weight:700; margin-bottom:3px;
+}
+.brief span{font-size:13.5px; line-height:1.65; color:var(--ink);}
+
+.cards{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px;
+}
+.card{
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:18px 18px 14px;
+  box-shadow:var(--shadow);
+  display:flex; flex-direction:column;
+  transition:transform .18s ease, border-color .18s ease;
+}
+.card:hover{transform:translateY(-2px); border-color:var(--line-strong);}
+.card.hide{display:none;}
+.card-top{
+  display:flex; align-items:baseline; gap:9px; margin-bottom:10px;
+}
+.card-idx{
+  font-family:var(--serif); font-size:13px; font-weight:700;
+  color:var(--accent); flex:0 0 auto; letter-spacing:.04em;
+}
+.card h3{
+  font-family:var(--serif); font-size:17.5px; line-height:1.45;
+  margin:0; font-weight:700; flex:1 1 auto;
+}
+.rate{
+  flex:0 0 auto; font-size:11.5px; color:var(--gold);
+  border:1px solid rgba(165,122,52,.4); border-radius:999px;
+  padding:1px 8px; white-space:nowrap; background:rgba(165,122,52,.06);
+}
+.exchange{
+  display:grid; grid-template-columns:1fr auto 1fr; gap:8px;
+  margin-bottom:11px;
+}
+.ex{
+  border:1px solid var(--line); border-radius:9px;
+  padding:7px 10px; display:flex; flex-direction:column; gap:1px;
+  min-width:0;
+}
+.ex-label{font-size:11px; letter-spacing:.1em; color:var(--muted); font-weight:700;}
+.ex-text{font-size:13.5px; line-height:1.55;}
+.ex.cost{background:rgba(30,42,35,.035);}
+.ex.gain{background:rgba(45,86,66,.075); border-color:rgba(45,86,66,.25);}
+.ex.gain .ex-label{color:var(--green);}
+.ex-arrow{align-self:center; font-size:16px; color:var(--line-strong); font-family:var(--serif);}
+
+.block-title{
+  font-size:11px; letter-spacing:.12em; font-weight:700; color:var(--muted);
+  margin:0 0 3px;
+}
+.why{margin:0 0 10px; font-size:13.8px; color:var(--ink); line-height:1.7;}
+.steps{
+  margin:0 0 10px; padding:0; list-style:none;
+  counter-reset:step;
+}
+.steps li{
+  position:relative; padding-left:20px; margin-bottom:4px;
+  font-size:13.4px; line-height:1.65; color:var(--ink);
+}
+.steps li::before{
+  counter-increment:step; content:counter(step);
+  position:absolute; left:0; top:3px;
+  width:15px; height:15px; border-radius:50%;
+  background:rgba(45,86,66,.12); color:var(--green);
+  font-size:10px; font-weight:700; line-height:15px; text-align:center;
+}
+.tip{
+  margin:0 0 11px; padding:7px 10px;
+  font-size:13px; line-height:1.65;
+  background:rgba(165,122,52,.08); border-left:2px solid var(--gold);
+  border-radius:0 6px 6px 0; color:#5c451f;
+}
+.tip b{font-weight:700; margin-right:4px;}
+.tags{display:flex; flex-wrap:wrap; gap:5px; margin-top:auto; padding-top:2px;}
+.tag{
+  font-size:11.5px; padding:1px 8px; border-radius:5px;
+  border:1px solid var(--line); color:var(--muted); background:rgba(244,239,228,.6);
+}
+.tag.t-free{color:#2d5642; border-color:rgba(45,86,66,.3); background:rgba(45,86,66,.07);}
+.tag.t-major{color:#8d3a22; border-color:rgba(191,71,39,.3); background:rgba(191,71,39,.07);}
+.tag.t-avoid{color:#7a5217; border-color:rgba(165,122,52,.35); background:rgba(165,122,52,.08);}
+.empty-tip{
+  display:none; text-align:center; color:var(--muted);
+  padding:50px 10px; font-size:15px;
+}
+.empty-tip.show{display:block;}
+
+/* ===== 证据等级 ===== */
+.ev{
+  flex:0 0 auto; font-size:11px; border-radius:4px; padding:1px 6px;
+  font-weight:700; letter-spacing:.03em; white-space:nowrap;
+}
+.ev-a{background:rgba(45,86,66,.14); color:var(--green); border:1px solid rgba(45,86,66,.35);}
+.ev-b{background:rgba(30,42,35,.07); color:#46554c; border:1px solid rgba(30,42,35,.2);}
+.ev-c{background:rgba(165,122,52,.1); color:#7a5a24; border:1px solid rgba(165,122,52,.3);}
+.basis{
+  margin:-4px 0 10px; font-size:12.5px; color:var(--muted); line-height:1.65;
+}
+.basis b{color:var(--ink); font-weight:700; margin-right:4px; letter-spacing:.05em;}
+.legend{
+  max-width:1200px; margin:0 auto; padding:10px 22px 4px;
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px;
+  font-size:12.5px; color:var(--muted);
+}
+.legend .ev{font-size:11px;}
+
+/* ===== 量化速查表 ===== */
+.quickref{
+  max-width:1200px; margin:0 auto; padding:30px 22px 8px;
+}
+.ref-head{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:14px;}
+.ref-head h2{font-family:var(--serif); font-size:26px; margin:0; font-weight:700;}
+.ref-head span{font-size:13px; color:var(--muted);}
+.ref-grid{
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px;
+}
+.ref-card{
+  background:var(--paper-2); border:1px solid var(--line); border-radius:12px;
+  padding:14px 15px; box-shadow:var(--shadow);
+}
+.ref-card h3{
+  font-family:var(--serif); font-size:16px; margin:0 0 8px; font-weight:700;
+  display:flex; align-items:center; gap:6px;
+}
+.ref-card h3::before{content:""; width:6px; height:6px; background:var(--accent); border-radius:50%;}
+.ref-row{
+  display:flex; justify-content:space-between; gap:10px;
+  padding:6px 0; border-bottom:1px dashed var(--line);
+  font-size:13px; line-height:1.55;
+}
+.ref-row:last-child{border-bottom:0;}
+.ref-row .k{color:var(--muted); flex:0 0 auto; max-width:46%;}
+.ref-row .v{text-align:right; font-weight:500; color:var(--ink);}
+.ref-note{font-size:12px; color:var(--muted); margin:10px 0 0;}
+
+/* ===== 兜底求助 & 路径 ===== */
+.help,.paths{max-width:1200px; margin:0 auto; padding:34px 22px 6px;}
+.help{scroll-margin-top:92px;}
+section[id], .quickref[id], .tool-sec[id]{scroll-margin-top:92px;}
+.help-head,.paths-head{margin-bottom:14px;}
+.help-head h2,.paths-head h2{font-family:var(--serif); font-size:26px; margin:0 0 4px; font-weight:700;}
+.help-head p,.paths-head p{margin:0; font-size:13.5px; color:var(--muted);}
+.help-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px;}
+.help-card{
+  background:var(--paper-2); border:1px solid var(--line); border-radius:12px;
+  padding:14px 15px; box-shadow:var(--shadow);
+}
+.help-card h3{font-family:var(--serif); font-size:16.5px; margin:0 0 6px; font-weight:700;}
+.help-card ol{margin:0 0 8px; padding-left:18px; font-size:13.2px; line-height:1.7;}
+.help-card li{margin-bottom:3px;}
+.phones{display:flex; flex-wrap:wrap; gap:5px;}
+.phones span{
+  font-size:12px; padding:1px 8px; border-radius:999px;
+  background:rgba(191,71,39,.08); border:1px solid rgba(191,71,39,.25); color:#8d3a22;
+  white-space:nowrap;
+}
+.paths-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px;}
+.path-card{
+  border:1px solid var(--line); border-radius:10px; padding:11px 13px;
+  background:rgba(251,248,240,.65); font-size:13.2px; line-height:1.65;
+}
+.path-card b{display:block; font-family:var(--serif); font-size:14.5px; margin-bottom:2px;}
+
+/* ===== 搜索 & 回到顶部 ===== */
+.search-wrap{display:flex; align-items:center; gap:6px;}
+.search-wrap input{
+  width:160px; padding:5px 10px; font-size:13px; font-family:var(--sans);
+  border:1px solid var(--line-strong); border-radius:8px;
+  background:var(--paper-2); color:var(--ink); outline:none;
+}
+.search-wrap input:focus{border-color:var(--green);}
+#backTop{
+  position:fixed; right:20px; bottom:26px; z-index:60;
+  width:42px; height:42px; border-radius:50%;
+  border:1px solid var(--line-strong); background:var(--paper-2); color:var(--ink);
+  font-size:17px; cursor:pointer; box-shadow:0 4px 16px rgba(30,42,35,.18);
+  display:none; align-items:center; justify-content:center;
+}
+#backTop.show{display:flex;}
+#backTop:hover{background:var(--ink); color:var(--paper-2);}
+
+/* ===== 体检清单 / 年度复盘 / 计算器 / 反面清单 ===== */
+.tool-sec{max-width:1200px; margin:0 auto; padding:34px 22px 6px;}
+.tool-head{margin-bottom:14px;}
+.tool-head h2{font-family:var(--serif); font-size:26px; margin:0 0 4px; font-weight:700;}
+.tool-head p{margin:0; font-size:13.5px; color:var(--muted);}
+.table-wrap{
+  overflow-x:auto; border:1px solid var(--line); border-radius:12px;
+  background:var(--paper-2); box-shadow:var(--shadow);
+}
+.check-table{width:100%; border-collapse:collapse; font-size:13.4px; min-width:720px;}
+.check-table th{
+  text-align:left; font-weight:700; color:var(--paper-2); background:var(--green);
+  padding:10px 13px; font-size:13px; letter-spacing:.04em; white-space:nowrap;
+}
+.check-table td{
+  padding:10px 13px; border-top:1px solid var(--line); vertical-align:top; line-height:1.65;
+}
+.check-table tr:nth-child(even) td{background:rgba(244,239,228,.45);}
+.check-table td:first-child{font-family:var(--serif); font-weight:700; white-space:nowrap; color:var(--ink);}
+.check-table td:nth-child(2){color:var(--ink);}
+.tool-note{font-size:12.5px; color:var(--muted); margin:10px 0 0; line-height:1.7;}
+
+.tool-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:14px; align-items:start;}
+.panel{
+  background:var(--paper-2); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; box-shadow:var(--shadow);
+}
+.panel h3{font-family:var(--serif); font-size:18px; margin:0 0 4px; font-weight:700;}
+.panel .sub{font-size:12.5px; color:var(--muted); margin:0 0 10px;}
+.checks{display:grid; grid-template-columns:1fr 1fr; gap:4px 14px;}
+.check-item{
+  display:flex; align-items:flex-start; gap:7px;
+  font-size:13.3px; line-height:1.6; cursor:pointer; padding:2px 0;
+}
+.check-item input{margin-top:4px; accent-color:var(--green); cursor:pointer; flex:0 0 auto;}
+.check-item.done span{color:var(--muted); text-decoration:line-through;}
+.progress-row{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  margin-top:12px; padding-top:10px; border-top:1px dashed var(--line-strong);
+  font-size:13px; color:var(--muted);
+}
+.progress-row button{
+  font-family:var(--sans); font-size:12.5px; cursor:pointer;
+  padding:3px 10px; border-radius:8px; border:1px solid var(--line-strong);
+  background:transparent; color:var(--ink);
+}
+.progress-row button:hover{background:var(--ink); color:var(--paper-2); border-color:var(--ink);}
+.calc-row{display:flex; align-items:center; gap:8px; margin-bottom:9px;}
+.calc-row label{flex:0 0 auto; font-size:13px; color:var(--muted); width:82px;}
+.calc-row input{
+  width:110px; padding:5px 8px; font-size:13px; font-family:var(--sans);
+  border:1px solid var(--line-strong); border-radius:8px;
+  background:var(--paper); color:var(--ink); outline:none;
+}
+.calc-row input:focus{border-color:var(--green);}
+.calc-row span{font-size:12.5px; color:var(--muted);}
+.calc-out{
+  margin-top:10px; display:flex; flex-direction:column; gap:5px;
+  font-size:13.2px; line-height:1.65;
+}
+.calc-out b{color:var(--green);}
+
+.anti-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px;}
+.anti-card{
+  background:var(--paper-2); border:1px solid var(--line); border-radius:12px;
+  padding:14px 16px; box-shadow:var(--shadow);
+}
+.anti-card h3{
+  font-family:var(--serif); font-size:16.5px; margin:0 0 7px; font-weight:700;
+  display:flex; align-items:center; gap:6px;
+}
+.anti-card h3::before{content:"×"; width:18px; height:18px; border-radius:50%; background:rgba(191,71,39,.12); color:var(--accent); font-size:12px; display:inline-flex; align-items:center; justify-content:center; font-weight:700;}
+.anti-card ul{margin:0; padding:0; list-style:none;}
+.anti-card li{font-size:13.2px; line-height:1.65; padding:3px 0 3px 14px; position:relative;}
+.anti-card li::before{content:""; position:absolute; left:2px; top:11px; width:4px; height:4px; border-radius:50%; background:var(--accent);}
+.anti-card li b{font-weight:700;}
+.ask3{
+  margin-top:12px; padding:11px 14px; border-radius:10px;
+  background:rgba(191,71,39,.07); border:1px solid rgba(191,71,39,.25);
+  font-size:13.3px; line-height:1.7;
+}
+@media (max-width:860px){
+  .tool-grid{grid-template-columns:1fr;}
+  .anti-grid{grid-template-columns:1fr;}
+  .checks{grid-template-columns:1fr;}
+  .tool-sec{padding-left:14px; padding-right:14px;}
+}
+/* ===== 阅读进度 & 头图增强 ===== */
+#readBar{
+  position:fixed; top:0; left:0; height:3px; width:0; z-index:99;
+  background:linear-gradient(90deg, var(--accent), var(--gold));
+  transition:width .08s linear; pointer-events:none;
+}
+.hero{position:relative; overflow:hidden; border-radius:0 0 28px 28px;}
+.hero::before{
+  content:""; position:absolute; right:-110px; top:-120px; width:380px; height:380px;
+  border-radius:50%; pointer-events:none;
+  background:radial-gradient(circle at 35% 35%, rgba(191,71,39,.16), rgba(165,122,52,.08) 55%, transparent 72%);
+}
+.hero > *{position:relative; z-index:1;}
+.hero-actions{display:flex; flex-wrap:wrap; gap:9px; margin-top:22px;}
+.hero-actions a,.hero-actions button{
+  font-family:inherit; font-size:13.5px; padding:8px 16px; border-radius:999px;
+  border:1px solid var(--ink); background:var(--ink); color:var(--paper-2);
+  transition:.18s ease; cursor:pointer; line-height:1.5;
+}
+.hero-actions a:hover,.hero-actions button:hover{background:var(--accent); border-color:var(--accent); transform:translateY(-1px);}
+.hero-actions a.ghost,.hero-actions button.ghost{background:transparent; color:var(--ink);}
+.hero-actions a.ghost:hover,.hero-actions button.ghost:hover{background:var(--ink); color:var(--paper-2); border-color:var(--ink);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,label:focus-visible,[tabindex]:focus-visible{
+  outline:2.5px solid var(--accent); outline-offset:2px; border-radius:3px;
+}
+.sec-tag{
+  display:inline-block; font-size:10.5px; letter-spacing:.18em; font-weight:700;
+  color:var(--accent); border:1px solid rgba(191,71,39,.35); border-radius:999px;
+  padding:2px 10px; margin-bottom:7px; background:rgba(191,71,39,.05);
+}
+
+/* ===== 自测 ===== */
+.quiz{
+  max-width:1200px; margin:36px auto 0; padding:0 22px;
+  scroll-margin-top:92px;
+}
+.quiz-inner{
+  background:linear-gradient(135deg, #1d2f25 0%, #2d5642 55%, #3c6e54 100%);
+  border-radius:20px; padding:30px 34px; color:#fbf8f0;
+  display:grid; grid-template-columns:.85fr 1.15fr; gap:30px; align-items:center;
+  box-shadow:0 26px 60px -34px rgba(30,42,35,.65);
+  position:relative; overflow:hidden;
+}
+.quiz-inner::after{
+  content:"?"; position:absolute; right:34%; top:-46px; font-family:var(--serif);
+  font-size:230px; font-weight:900; color:rgba(251,248,240,.05); pointer-events:none;
+}
+.quiz-intro{position:relative; z-index:1;}
+.quiz-intro .sec-tag{color:#f0c98a; border-color:rgba(240,201,138,.45); background:rgba(240,201,138,.08);}
+.quiz-intro h2{font-family:var(--serif); font-size:28px; line-height:1.35; margin:0 0 10px; font-weight:700;}
+.quiz-intro p{font-size:13.8px; line-height:1.8; color:rgba(251,248,240,.78); margin:0 0 12px;}
+.quiz-meta{display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:rgba(251,248,240,.65);}
+.quiz-meta b{color:#f0c98a; font-family:var(--serif); font-size:17px; margin-right:3px;}
+.quiz-box{
+  position:relative; z-index:1;
+  background:#fbf8f0; color:var(--ink); border-radius:15px;
+  padding:20px 22px 18px; min-height:260px; display:flex; flex-direction:column;
+  box-shadow:0 12px 30px -20px rgba(0,0,0,.5);
+}
+.q-progress{display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:7px;}
+.q-bar{height:6px; border-radius:999px; background:rgba(30,42,35,.08); overflow:hidden; margin-bottom:16px;}
+.q-bar i{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg, var(--accent), var(--gold)); transition:width .3s ease;}
+.q-text{font-family:var(--serif); font-size:19px; line-height:1.5; margin:0 0 15px; font-weight:700;}
+.q-opts{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;}
+.q-opt{
+  cursor:pointer; font-family:var(--sans); font-size:14px; color:var(--ink);
+  padding:11px 14px; border-radius:10px; border:1px solid var(--line-strong);
+  background:var(--paper-2); text-align:left; transition:.15s ease;
+}
+.q-opt:hover{border-color:var(--green); background:rgba(45,86,66,.07); transform:translateY(-1px);}
+.q-hint{font-size:12px; color:var(--muted); margin-top:auto;}
+.q-form{display:grid; gap:10px;}
+.q-form label{font-size:12.5px; color:var(--muted); display:grid; gap:4px;}
+.q-form input,.q-form select{
+  font-family:var(--sans); font-size:14px; padding:9px 10px; border-radius:9px;
+  border:1px solid var(--line-strong); background:var(--paper-2); color:var(--ink);
+  width:100%; box-sizing:border-box;
+}
+.q-form-row{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+.q-start{justify-self:start; margin-top:2px;}
+.last-result{
+  font-size:12.5px; color:var(--muted); background:rgba(45,86,66,.07);
+  border-radius:8px; padding:7px 10px; margin-bottom:10px;
+  display:flex; justify-content:space-between; gap:8px; align-items:center; flex-wrap:wrap;
+}
+.last-result button{
+  border:none; background:none; color:var(--green); cursor:pointer;
+  font-family:var(--sans); font-size:12.5px; text-decoration:underline; padding:0;
+}
+.result-who{font-size:12.5px; color:var(--muted); margin:0 0 10px;}
+.plan{margin:0 0 12px; padding:0; list-style:none; display:grid; gap:7px;}
+.plan li{background:rgba(45,86,66,.06); border-radius:8px; padding:8px 10px; font-size:13px; line-height:1.62;}
+.plan li b{color:var(--green); margin-right:4px;}
+.plan li a{color:var(--green); border-bottom:1px dashed rgba(45,86,66,.5);}
+.chapnav{
+  max-width:1200px; margin:18px auto 0; padding:0 22px;
+  display:flex; gap:8px; overflow-x:auto; scrollbar-width:none;
+}
+.chapnav::-webkit-scrollbar{display:none;}
+.chapnav a{
+  flex:0 0 auto; font-size:12.8px; color:var(--muted);
+  padding:6px 13px; border-radius:999px; border:1px solid var(--line);
+  background:rgba(251,248,240,.72); transition:.15s ease; white-space:nowrap;
+}
+.chapnav a:hover{color:var(--ink); border-color:var(--line-strong); background:var(--paper-2);}
+.chapnav a b{color:var(--accent); font-family:var(--serif); margin-right:4px;}
+.q-result{display:none;}
+.q-result.show{display:block;}
+.result-top{display:flex; align-items:baseline; gap:12px; margin-bottom:4px;}
+.result-score{font-family:var(--serif); font-size:44px; font-weight:900; line-height:1; color:var(--accent);}
+.result-score small{font-size:15px; color:var(--muted); font-weight:400;}
+.result-tier{font-family:var(--serif); font-size:18px; font-weight:700; margin:0 0 8px;}
+.result-desc{font-size:13.3px; color:var(--muted); margin:0 0 10px; line-height:1.7;}
+.result-list{margin:0 0 12px; padding:0; list-style:none; font-size:13.2px; line-height:1.65;}
+.result-list li{padding:6px 0 6px 20px; position:relative; border-bottom:1px dashed var(--line);}
+.result-list li::before{content:"→"; position:absolute; left:0; color:var(--accent);}
+.result-actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;}
+.btn-mini{
+  font-family:var(--sans); font-size:13px; cursor:pointer; padding:7px 14px;
+  border-radius:9px; border:1px solid var(--ink); background:var(--ink); color:var(--paper-2);
+  transition:.15s ease;
+}
+.btn-mini:hover{background:var(--green); border-color:var(--green);}
+.btn-mini.ghost{background:transparent; color:var(--ink);}
+.btn-mini.ghost:hover{background:rgba(30,42,35,.07); color:var(--ink); border-color:var(--ink);}
+
+/* ===== 专题补遗 ===== */
+.topic-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px;}
+.topic-card{
+  background:var(--paper-2); border:1px solid var(--line); border-radius:12px;
+  padding:16px 17px 14px; box-shadow:var(--shadow); display:flex; flex-direction:column;
+  border-top:3px solid var(--green);
+}
+.topic-card:nth-child(2n){border-top-color:var(--accent);}
+.topic-card:nth-child(3n){border-top-color:var(--gold);}
+.topic-card h3{font-family:var(--serif); font-size:17px; margin:0 0 3px; font-weight:700;}
+.tp-sub{font-size:12px; color:var(--accent); margin:0 0 8px; font-weight:700; letter-spacing:.04em;}
+.topic-card ul{margin:0 0 10px; padding:0; list-style:none;}
+.topic-card li{font-size:13.2px; line-height:1.68; padding:3px 0 3px 14px; position:relative;}
+.topic-card li::before{content:""; position:absolute; left:2px; top:11px; width:4px; height:4px; border-radius:50%; background:var(--green);}
+.topic-card li b{font-weight:700;}
+.tp-foot{
+  margin-top:auto; font-size:12.4px; line-height:1.65; color:var(--muted);
+  background:rgba(45,86,66,.06); border-radius:8px; padding:7px 10px;
+}
+.basis-link{
+  margin-left:8px; font-size:12px; color:var(--green);
+  border-bottom:1px dashed rgba(45,86,66,.5); white-space:nowrap;
+}
+.basis-link:hover{color:var(--accent); border-color:var(--accent);}
+
+/* ===== 滚动显现 ===== */
+.js .reveal{opacity:0; transform:translateY(14px); transition:opacity .5s ease, transform .5s ease;}
+.js .reveal.in{opacity:1; transform:none;}
+.card.flash{outline:2px solid var(--accent); outline-offset:2px; animation:flashPulse 1.6s ease;}
+.na{margin:8px 0 0; padding-left:9px; border-left:2px solid rgba(165,122,52,.55); font-size:13.2px; line-height:1.68; color:var(--muted);}
+.na b{color:var(--gold); margin-right:5px; letter-spacing:.04em;}
+.card-toggle{display:none;}
+.mini-toggle{
+  font-family:var(--sans); font-size:12.5px; color:var(--green); cursor:pointer;
+  padding:6px 12px; border-radius:999px; border:1px solid rgba(45,86,66,.35);
+  background:rgba(45,86,66,.06); white-space:nowrap;
+}
+.mini-toggle:hover{background:rgba(45,86,66,.12);}
+@media (max-width:720px){
+  .card-toggle{
+    display:block; width:100%; margin-top:10px; cursor:pointer;
+    font-family:var(--sans); font-size:13px; color:var(--green);
+    padding:10px 12px; border-radius:8px; border:1px dashed rgba(45,86,66,.45);
+    background:rgba(45,86,66,.05); text-align:left; min-height:40px;
+  }
+  .card.collapsed .why,
+  .card.collapsed .basis,
+  .card.collapsed .block-title,
+  .card.collapsed .steps,
+  .card.collapsed .tip,
+  .card.collapsed .na{display:none;}
+  .mini-toggle{display:inline-block;}
+}
+@media (min-width:721px){
+  .mini-toggle{display:none;}
+}
+@keyframes flashPulse{
+  0%{box-shadow:0 0 0 0 rgba(191,71,39,.45);}
+  60%{box-shadow:0 0 0 10px rgba(191,71,39,0);}
+  100%{box-shadow:var(--shadow);}
+}
+
+@media (max-width:860px){
+  .quiz{padding-left:14px; padding-right:14px;}
+  .quiz-inner{grid-template-columns:1fr; padding:22px 18px; gap:18px;}
+  .topic-grid{grid-template-columns:1fr;}
+  .q-opts{grid-template-columns:1fr;}
+  .q-form-row{grid-template-columns:1fr;}
+  .chapnav{padding-left:14px; padding-right:14px;}
+}
+@media print{
+  body.print-result > *{display:none !important;}
+  body.print-result #quiz{display:block !important; max-width:none; margin:0; padding:0;}
+  body.print-result .quiz-inner{display:block; background:#fff !important; color:#000; box-shadow:none; padding:0;}
+  body.print-result .quiz-intro, body.print-result .quiz-meta{display:none !important;}
+  body.print-result .quiz-box{box-shadow:none; border:1px solid #333; background:#fff; color:#000; min-height:0;}
+  body.print-result .result-actions{display:none !important;}
+  body.print-result .plan li, body.print-result .result-list li{border-color:#999; background:#fff;}
+}
+@media print{
+  #readBar,.quiz,.topbar,.toolbar,.age-finder,#backTop,.search-wrap{display:none !important;}
+  .js .reveal{opacity:1 !important; transform:none !important;}
+  body{background:#fff;}
+  .card{break-inside:avoid; box-shadow:none;}
+  .stage{break-inside:auto;}
+}
+
+@media print{
+  .topbar,.toolbar,.age-finder,#backTop,.search-wrap,.chapnav,.hero-actions,.legend,#readBar{display:none !important;}
+  body{background:#fff;}
+  .card{break-inside:avoid; box-shadow:none;}
+  .stage{break-inside:auto;}
+  .card-toggle{display:none !important;}
+  .card.collapsed .why,.card.collapsed .basis,.card.collapsed .block-title,
+  .card.collapsed .steps,.card.collapsed .tip,.card.collapsed .na{display:block !important;}
+  .hero{box-shadow:none;}
+  .na{font-size:10.6pt;}
+  .stage-head{break-after:avoid;}
+  h2,h3{break-after:avoid;}
+  a[href^="http"]{color:#000; text-decoration:none;}
+}
+
+/* ===== 结尾 ===== */
+.outro{
+  max-width:1200px; margin:34px auto 0; padding:30px 34px;
+  background:var(--ink); color:var(--paper-2); border-radius:14px;
+  display:grid; grid-template-columns:1fr 1.05fr; gap:24px 44px;
+}
+.outro h2{font-family:var(--serif); font-size:24px; margin:0 0 10px; font-weight:700;}
+.outro p{font-size:13.8px; color:rgba(251,248,240,.8); margin:0 0 10px; line-height:1.8;}
+.outro .four{display:grid; grid-template-columns:1fr 1fr; gap:12px 18px;}
+.outro .four div{border-left:2px solid var(--accent); padding-left:11px; font-size:13.4px; line-height:1.65;}
+.outro .four b{display:block; color:#fff; font-family:var(--serif); font-size:15px; margin-bottom:2px;}
+footer{
+  max-width:1200px; margin:0 auto; padding:18px 22px 44px;
+  font-size:12px; color:var(--muted); line-height:1.7;
+}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr; gap:26px; padding-top:38px;}
+  .hero-side{border-left:0; border-top:2px solid var(--ink); padding:16px 0 0;}
+  .stage-brief{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .ref-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .help-grid{grid-template-columns:1fr;}
+  .paths-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .outro{grid-template-columns:1fr; padding:24px 20px; margin-left:14px; margin-right:14px;}
+  .topbar-inner{padding:8px 14px; gap:10px;}
+  .brand span.brand-text{display:none;}
+  main,.hero,.toolbar,.legend,.quickref,.help,.paths,footer{padding-left:14px; padding-right:14px;}
+  .stage-head{gap:12px;}
+  .stage-num{font-size:34px;}
+  .stage.you{padding-left:12px; padding-right:12px;}
+}
+@media (max-width:560px){
+  .exchange{grid-template-columns:1fr;}
+  .ex-arrow{display:none;}
+  .toolbar{padding-top:10px; padding-bottom:10px;}
+  .age-finder{width:100%;}
+  .search-wrap{width:100%;}
+  .search-wrap input{flex:1 1 auto; width:auto;}
+  .ref-grid,.paths-grid{grid-template-columns:1fr;}
+  .outro .four{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<div id="readBar"></div>
+<script>document.documentElement.classList.add("js");</script>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-seal">值</span><span class="brand-text">各年龄段 · 高性价比人生指南</span></div>
+    <nav class="age-nav" id="ageNav" aria-label="年龄段导航"></nav>
+  </div>
+</header>
+
+<!-- ===== 头图 ===== -->
+<section class="hero">
+  <div>
+    <div class="eyebrow">A FIELD GUIDE BY AGE · 分龄详解版</div>
+    <h1>每个年龄段，<br>都有它的<em>高性价比</em>活法</h1>
+    <p class="hero-lead">用最少的钱、时间和精力，换回最多的寿命、时间和自由。每一条都写清楚：花掉什么、换回什么、为什么值、具体怎么做、要避开什么坑，并标明证据有多硬、依据是什么。</p>
+    <div class="resource-pills">
+      <span>换寿命 · 少生病</span>
+      <span>换时间 · 少内耗</span>
+      <span>换金钱 · 少踩坑</span>
+      <span>换自由 · 有选择</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#quiz">30 秒自测我的风险点</a>
+      <a class="ghost" href="#quickref">量化速查表</a>
+      <a class="ghost" href="#checkup">体检清单</a>
+      <a class="ghost" href="#help">兜底求助</a>
+      <button type="button" class="ghost" id="printAll" title="把整份指南打印或另存为 PDF">打印 / 存 PDF</button>
+    </div>
+  </div>
+  <div class="hero-side">
+    <p>这不是任务清单，而是一张按人生阶段排好的备选单。每个阶段都附了“阶段要务、钱怎么安排、健康重点”，挑走一两条就算数，剩下的放着，用到时再回来查。</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong id="statStages">7</strong><span>个人生阶段</span></div>
+      <div class="hero-stat"><strong id="statItems">0</strong><span>条详细建议</span></div>
+      <div class="hero-stat"><strong>3</strong><span>档证据等级</span></div>
+    </div>
+    <div class="howto"><b>怎么用：</b>① 输入年龄定位到你的阶段；② 按“不花钱 / 半小时内能做到”挑两条；③ 每条建议看完“花掉 → 换回”，觉得划算再做。</div>
+  </div>
+</section>
+
+<!-- ===== 章节导航 ===== -->
+<nav class="chapnav" aria-label="章节导航">
+  <a href="#quickref"><b>01</b>量化速查表</a>
+  <a href="#quiz"><b>02</b>30 秒自测</a>
+  <a href="#stages"><b>03</b>分年龄建议</a>
+  <a href="#checkup"><b>04</b>体检清单</a>
+  <a href="#annual"><b>05</b>年度复盘</a>
+  <a href="#anti"><b>06</b>反面清单</a>
+  <a href="#topics"><b>07</b>专题补遗</a>
+  <a href="#help"><b>08</b>兜底求助</a>
+  <a href="#paths"><b>09</b>路径适配</a>
+</nav>
+
+<!-- ===== 筛选栏 ===== -->
+<div class="toolbar">
+  <div class="filter-group" id="filterGroup" role="group" aria-label="筛选建议">
+    <button class="fbtn on" data-filter="all" aria-pressed="true">全部</button>
+    <button class="fbtn" data-filter="free" aria-pressed="false">不花钱</button>
+    <button class="fbtn" data-filter="quick" aria-pressed="false">半小时内能做到</button>
+    <button class="fbtn" data-filter="long" aria-pressed="false">长期坚持</button>
+    <button class="fbtn" data-filter="major" aria-pressed="false">人生大事</button>
+    <button class="fbtn" data-filter="avoid" aria-pressed="false">避坑</button>
+    <button class="fbtn" data-filter="evA" aria-pressed="false">只看 A 级证据</button>
+  </div>
+  <div class="filter-count" id="filterCount" aria-live="polite"></div>
+  <button type="button" class="mini-toggle" id="expandAll" aria-controls="stages">展开全部</button>
+  <div class="search-wrap">
+    <input id="searchInput" type="search" placeholder="搜索：体检 / 保险 / 存钱…" aria-label="搜索建议">
+  </div>
+  <div class="age-finder">
+    <span>我今年</span>
+    <input id="ageInput" type="number" min="1" max="120" placeholder="年龄" inputmode="numeric">
+    <span>岁</span>
+    <button id="ageGo" type="button">定位</button>
+  </div>
+</div>
+
+<div class="legend">
+  <span>证据等级：</span>
+  <span class="ev ev-a">A 强证据</span><span>临床指南 / 法律法规 / 大样本研究支持</span>
+  <span class="ev ev-b">B 较强</span><span>多数研究或行业共识</span>
+  <span class="ev ev-c">C 经验</span><span>生活经验与常识，因人而异</span>
+  <span>· 卡片上的“出处”可点击打开原文或官方页面</span>
+</div>
+
+<!-- ===== 量化速查表 ===== -->
+<section class="quickref" id="quickref">
+  <div class="ref-head">
+    <h2>量化速查表</h2>
+    <span>不必记，拿不准的时候回来对一下数字</span>
+  </div>
+  <div class="ref-grid">
+    <div class="ref-card">
+      <h3>金钱账本</h3>
+      <div class="ref-row"><span class="k">应急金</span><span class="v">3–6 个月开销；35 岁后家庭 6–12 个月</span></div>
+      <div class="ref-row"><span class="k">每月储蓄率</span><span class="v">收入的 15%–20%</span></div>
+      <div class="ref-row"><span class="k">房贷月供</span><span class="v">≤ 家庭月收入 1/3</span></div>
+      <div class="ref-row"><span class="k">全年保费预算</span><span class="v">≤ 家庭年收入 5%–10%</span></div>
+      <div class="ref-row"><span class="k">大额消费冷静期</span><span class="v">48–72 小时</span></div>
+      <div class="ref-row"><span class="k">不懂的投资</span><span class="v">不碰；承诺高息保本当骗局</span></div>
+    </div>
+    <div class="ref-card">
+      <h3>身体指标</h3>
+      <div class="ref-row"><span class="k">睡眠（成人）</span><span class="v">7–9 小时 / 天</span></div>
+      <div class="ref-row"><span class="k">运动</span><span class="v">每周 150 分钟中等强度 + 2 次力量</span></div>
+      <div class="ref-row"><span class="k">久坐</span><span class="v">每 45–60 分钟起身活动</span></div>
+      <div class="ref-row"><span class="k">体检 / 洗牙</span><span class="v">体检每年 1 次；洗牙 6–12 个月 1 次</span></div>
+      <div class="ref-row"><span class="k">盐 / 油 / 添加糖</span><span class="v">盐 &lt;5g，油 25–30g，糖最好 &lt;25g</span></div>
+      <div class="ref-row"><span class="k">BMI / 腰围</span><span class="v">18.5–23.9；男 &lt;90cm，女 &lt;85cm</span></div>
+    </div>
+    <div class="ref-card">
+      <h3>家庭与安全</h3>
+      <div class="ref-row"><span class="k">月还款总额</span><span class="v">≤ 月收入 30%–40%</span></div>
+      <div class="ref-row"><span class="k">买保险顺序</span><span class="v">先大人后小孩，先保障后理财</span></div>
+      <div class="ref-row"><span class="k">账号安全</span><span class="v">重要账号二次验证 + 密码不复用</span></div>
+      <div class="ref-row"><span class="k">证件备份</span><span class="v">身份证、保单、房产证拍照加密保存</span></div>
+      <div class="ref-row"><span class="k">紧急联系人</span><span class="v">至少 1 位，家人知道在哪找</span></div>
+      <div class="ref-row"><span class="k">大额转账</span><span class="v">隔一晚，先电话/当面核实</span></div>
+    </div>
+    <div class="ref-card">
+      <h3>人生节奏</h3>
+      <div class="ref-row"><span class="k">技能投入</span><span class="v">每天 1 小时 × 90 天</span></div>
+      <div class="ref-row"><span class="k">简历 / 面试</span><span class="v">每年更新 1 次，面试 1–2 次</span></div>
+      <div class="ref-row"><span class="k">社交</span><span class="v">每周至少 1 次见面或深聊</span></div>
+      <div class="ref-row"><span class="k">陪孩子</span><span class="v">每天 30 分钟不看手机</span></div>
+      <div class="ref-row"><span class="k">父母养老</span><span class="v">每年 1 次家庭沟通</span></div>
+      <div class="ref-row"><span class="k">年度复盘</span><span class="v">每年查 1 次：体检、保单、财务清单</span></div>
+    </div>
+  </div>
+  <p class="ref-note">这些是普通成年人的一般参考值，慢病患者、孕妇、儿童和特殊情况请以医生或专业人士意见为准。</p>
+</section>
+
+<!-- ===== 30 秒自测 ===== -->
+<section class="quiz" id="quiz">
+  <div class="quiz-inner">
+    <div class="quiz-intro">
+      <span class="sec-tag">QUIZ · 30 秒自测</span>
+      <h2>你现在最大的短板，<br>藏在哪一题里？</h2>
+      <p>10 道是非题，覆盖钱、健康、保障、安全和关系。做完直接告诉你最该先补的 2–3 件事，答案会跳到对应指南条目。</p>
+      <div class="quiz-meta">
+        <span><b>10</b>道题</span>
+        <span><b>30</b>秒</span>
+        <span><b>0</b>上传，结果只在本机</span>
+      </div>
+    </div>
+    <div class="quiz-box" id="quizBox"></div>
+  </div>
+</section>
+
+<main id="stages"></main>
+
+<div class="empty-tip" id="emptyTip">这个筛选条件下暂时没有条目，换一个条件看看。</div>
+
+<!-- ===== 按年龄体检清单 ===== -->
+<section class="tool-sec" id="checkup">
+  <div class="tool-head">
+    <h2>按年龄体检清单</h2>
+    <p>常规体检的底子人人都要有，加查项目按年龄和风险往上叠；具体项目请让医生根据你的家族史和既往病史调整。</p>
+  </div>
+  <div class="table-wrap">
+    <table class="check-table">
+      <thead>
+        <tr><th>年龄</th><th>基础项目（每年）</th><th>建议加查（按医嘱）</th><th>重点提醒</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>18–29 岁</td>
+          <td>身高体重 BMI、血压、血常规、尿常规、肝肾功能、空腹血糖、血脂；口腔检查</td>
+          <td>视力与眼底；女性妇科/乳腺检查按医嘱；有性生活女性按医生建议做宫颈癌筛查；乙肝两对半和疫苗咨询</td>
+          <td>第一次查血脂血糖留个底；体重和腰围尽早管起来。</td>
+        </tr>
+        <tr>
+          <td>30–39 岁</td>
+          <td>基础全套 + 心电图、腹部超声、甲状腺超声</td>
+          <td>尿酸、幽门螺杆菌（按需）、女性乳腺超声和宫颈筛查、男性前列腺相关咨询；有家族史者针对性加项</td>
+          <td>每次把报告收好，重点看连续几年的变化趋势。</td>
+        </tr>
+        <tr>
+          <td>40–49 岁</td>
+          <td>基础全套 + 心电图、腹部超声、颈动脉超声、血脂血糖</td>
+          <td>胃肠镜首次评估（按医生建议）、女性乳腺钼靶/超声、宫颈筛查；长期吸烟者咨询肺部低剂量螺旋 CT</td>
+          <td>40 岁是分水岭，慢病和肿瘤筛查要开始认真做。</td>
+        </tr>
+        <tr>
+          <td>50–64 岁</td>
+          <td>基础全套 + 心电图、腹部超声、眼底、听力、骨密度</td>
+          <td>胃肠镜按上次结果和医嘱复查；女性乳腺/宫颈筛查、男性前列腺检查；骨密度、心脑血管风险评估</td>
+          <td>已有高血压/糖尿病的，把复查和用药随访放在固定月份。</td>
+        </tr>
+        <tr>
+          <td>65 岁以上</td>
+          <td>基础全套 + 血压血糖血脂、肝肾功能、心电图、腹部超声、视力听力、口腔</td>
+          <td>骨密度、跌倒风险与平衡评估、营养评估、认知筛查（按医嘱）；疫苗按医生建议接种</td>
+          <td>带上既往病历和正在吃的药清单，请医生做用药核对。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tool-note">提醒：体检不是项目越多越好。PET-CT 全身扫描、全套肿瘤标志物这类项目不作为普通人的常规筛查；具体做什么，听正规医院医生的。慢病患者按医嘱复查，不受上表年龄限制。</p>
+</section>
+
+<!-- ===== 年度复盘 + 计算器 ===== -->
+<section class="tool-sec" id="annual">
+  <div class="tool-head">
+    <h2>一年一次的复盘 & 三个数算一算</h2>
+    <p>每年挑一天（生日或年底）把左边打一遍勾；右边的数字算完截图存手机。</p>
+  </div>
+  <div class="tool-grid">
+    <div class="panel">
+      <h3>年度复盘清单</h3>
+      <p class="sub">完成状态会保存在本机浏览器里，不上传。</p>
+      <div class="checks" id="annualChecks">
+        <label class="check-item"><input type="checkbox" data-key="c1"><span>核对社保、医保、公积金缴费记录</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c2"><span>更新简历，看看外面的机会和市场价</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c3"><span>检查保单：保额、受益人、是否该续费</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c4"><span>盘点资产、负债，算清应急金还差多少</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c5"><span>预约体检，和去年的报告对比一下</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c6"><span>洗牙或做一次口腔检查</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c7"><span>更新重要账号密码，确认开了二次验证</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c8"><span>整理证件、紧急联系人，告诉一位家人位置</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c9"><span>翻一遍年度账单，找出最该砍的三项开销</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c10"><span>学会一个新技能，或读完 2 本书</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c11"><span>和父母/伴侣聊一次养老和家庭财务</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c12"><span>检查家里隐患：防滑、燃气、电线、药箱效期</span></label>
+      </div>
+      <div class="progress-row">
+        <span id="annualProgress">已完成 0 / 12 项</span>
+        <button type="button" id="annualReset">清空重置</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>三个数算一算</h3>
+      <p class="sub">填完实时出结果，只存在你的浏览器里。</p>
+      <div class="calc-row"><label for="calcCost">每月必要开销</label><input id="calcCost" type="number" inputmode="numeric" placeholder="如 4000"><span>元</span></div>
+      <div class="calc-row"><label for="calcIncome">家庭月收入</label><input id="calcIncome" type="number" inputmode="numeric" placeholder="如 10000"><span>元</span></div>
+      <div class="calc-row"><label for="calcYear">年收入</label><input id="calcYear" type="number" inputmode="numeric" placeholder="如 120000"><span>元</span></div>
+      <div class="calc-out" id="calcOut">
+        <span>应急金 3–6 个月：<b id="outEmergency">—</b></span>
+        <span>房贷月供上限（1/3）：<b id="outLoan">—</b></span>
+        <span>全年保费预算（5%–10%）：<b id="outPremium">—</b></span>
+        <span>寿险保额参考（5–10 倍年收入）：<b id="outLifeIns">—</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 反面清单 ===== -->
+<section class="tool-sec" id="anti">
+  <div class="tool-head">
+    <h2>反面清单：这些钱和时间，可以直接省下</h2>
+    <p>原版指南里最爽的就是“直接不买”清单。下面这些是普通人最容易交的智商税和高风险操作。</p>
+  </div>
+  <div class="anti-grid">
+    <div class="anti-card">
+      <h3>健康类</h3>
+      <ul>
+        <li><b>“包治百病”的保健品和神药</b>：不能替代药物，有病先看医生。</li>
+        <li><b>高价“排毒、酸碱体质、防癌疗程”</b>：概念本身就不成立。</li>
+        <li><b>没医生建议的全身 PET-CT、全套肿瘤标志物</b>：健康人常规查这东西意义不大，还可能带来假警报。</li>
+        <li><b>乱吃减肥药、代餐当饭吃</b>：伤身体，减下来的也容易反弹。</li>
+        <li><b>几万块的高端体检套餐</b>：基础项目 + 医生针对性加项就够了。</li>
+      </ul>
+    </div>
+    <div class="anti-card">
+      <h3>钱财类</h3>
+      <ul>
+        <li><b>承诺“保本高息”的理财、养老项目</b>：高收益必然伴随高风险，保本高息基本是骗局。</li>
+        <li><b>荐股群、带单老师、炒币合约、加杠杆</b>：想赚快钱的最后大多亏光。</li>
+        <li><b>“零元学理财、先交钱才能做的兼职”</b>：前面免费，后面收割。</li>
+        <li><b>大额预付卡充值、拉人头返利</b>：跑路和传销高发。</li>
+        <li><b>替人担保、把大钱借给不熟的人</b>：风险你扛，利息别人拿。</li>
+      </ul>
+    </div>
+    <div class="anti-card">
+      <h3>学习与消费类</h3>
+      <ul>
+        <li><b>“三天速成、月入过万”培训班</b>：真正赚钱的技能都需要长期练。</li>
+        <li><b>贷款买课、高价早教、天赋测评、记忆大师班</b>：焦虑税的标配。</li>
+        <li><b>为凑满减囤货、自动续费不关</b>：用不上的便宜也是浪费。</li>
+        <li><b>租超出承受力的房子、为了面子换车换手机</b>：月月还，年年贬。</li>
+        <li><b>无效酒局、讨好型社交、为合群买单</b>：花钱买累，没人记你好。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ask3"><b>拿不准时问三句：</b>不买会怎样？有没有更便宜的替代？对方是不是在催我现在就决定？——三个问题里有两个答不上来，就先别付钱。</div>
+</section>
+
+<!-- ===== 专题补遗 ===== -->
+<section class="tool-sec" id="topics">
+  <div class="tool-head">
+    <span class="sec-tag">TOPICS · 六个常被忽略的专题</span>
+    <h2>主指南没展开的几块，补在这里</h2>
+    <p>亲密关系、心理成瘾、保险理赔、数字遗产、临终与照护——平时没人教，遇到时最慌。</p>
+  </div>
+  <div class="topic-grid">
+    <div class="topic-card">
+      <h3>亲密关系与性健康</h3>
+      <div class="tp-sub">先保护自己，再谈爱</div>
+      <ul>
+        <li><b>避孕和安全措施是底线</b>：安全套 + 双方体检；HPV 疫苗按年龄咨询接种，有性生活后按医嘱做宫颈筛查。</li>
+        <li><b>钱要谈清楚</b>：恋爱期间大额转账备注留痕，不替对方背债、不轻易共同贷款。</li>
+        <li><b>控制、辱骂、动手只有零次和无数次</b>：保留聊天记录、验伤病历，告诉可信的人，必要时报警或拨打 12338。</li>
+        <li><b>异常出血、疼痛、分泌物异常</b>：去正规医院妇科/皮肤性病科，别自己买药或信偏方。</li>
+        <li><b>分手或离婚</b>：先理清共同财产、债务和住处，必要时拨 12348 咨询。</li>
+      </ul>
+      <div class="tp-foot">性健康不是羞耻的事，正规医院问诊最可靠。</div>
+    </div>
+    <div class="topic-card">
+      <h3>心理与成瘾</h3>
+      <div class="tp-sub">情绪和手机、烟酒一样，都需要管理</div>
+      <ul>
+        <li><b>连续两周</b>情绪低落、失眠、没兴趣、易怒，或影响工作生活：去正规医院精神心理科，这跟感冒一样正常。</li>
+        <li><b>出现自伤想法</b>：立刻告诉身边人，拨打 12356 心理援助热线或 110，别独处。</li>
+        <li><b>手机成瘾</b>：睡前手机放客厅充电，关掉非必要通知，给刷视频设固定时段。</li>
+        <li><b>烟、酒、赌博</b>：戒烟可去戒烟门诊；赌博和网贷赌球很难靠意志自愈，先停账户、告诉家人、必要时报警。</li>
+        <li><b>别用暴食、购物、刷视频麻痹情绪</b>：换成散步、运动、找人说话。</li>
+      </ul>
+      <div class="tp-foot">心理问题越早求助，恢复越快，花费也越少。</div>
+    </div>
+    <div class="topic-card">
+      <h3>保险理赔流程</h3>
+      <div class="tp-sub">买对只是第一步，赔到才算数</div>
+      <ul>
+        <li><b>投保时如实告知</b>健康状况，看清等待期、免赔额和除外责任。</li>
+        <li><b>出事第一时间报案</b>（客服电话或 App），问清需要哪些材料、理赔时限。</li>
+        <li><b>收好资料</b>：病历、诊断证明、费用明细、发票原件、出院小结、检查报告。</li>
+        <li><b>先用医保结算，再走商业保险</b>；百万医疗通常扣除免赔额后报销。</li>
+        <li><b>被拒赔先要书面理由</b>，协商不成可向 12378 银行保险消费者投诉热线反映。</li>
+      </ul>
+      <div class="tp-foot">报案电话：12378（银行保险消费者投诉维权热线）。</div>
+    </div>
+    <div class="topic-card">
+      <h3>数字遗产与账号</h3>
+      <div class="tp-sub">人走了，手机里的钱和照片怎么办</div>
+      <ul>
+        <li><b>列一份账号清单</b>：手机号、微信、支付宝、网银、邮箱、云盘、社保 App，写明绑定手机和找回方式。</li>
+        <li><b>密码别只存在脑子里</b>：用密码管理器或密封保存，告诉一位信得过的家人放在哪。</li>
+        <li><b>零钱、理财、云盘照片都是财产</b>，提前了解平台的账号继承或纪念账号规则。</li>
+        <li><b>换号或停用手机前</b>：先解绑银行卡、改绑重要账号、转出照片和资料。</li>
+        <li><b>给老人和孩子</b>设置紧急联系人，教会最基本的挂失和冻结操作。</li>
+      </ul>
+      <div class="tp-foot">清单写清“在哪、怎么找回”，比只写密码更安全。</div>
+    </div>
+    <div class="topic-card">
+      <h3>临终安排与丧亲</h3>
+      <div class="tp-sub">提前说清楚，是对家人的体谅</div>
+      <ul>
+        <li><b>趁健康时聊清医疗意愿</b>：要不要抢救、插管、进 ICU，要不要以镇痛和舒适为主。</li>
+        <li><b>遗嘱写清财产归属和执行人</b>：存款、房产、股权分别列明，最好公证。</li>
+        <li><b>了解安宁疗护/临终关怀</b>：可向当地医院或社区卫生服务中心咨询。</li>
+        <li><b>丧亲后允许自己悲伤</b>：别急着处理遗物；如果半年还走不出来，去看心理医生。</li>
+        <li><b>遇到遗产纠纷</b>：先保存遗嘱和财产凭证，拨 12348 咨询，别在情绪里撕破脸。</li>
+      </ul>
+      <div class="tp-foot">这些事不吉利，但提前安排能少很多遗憾和纠纷。</div>
+    </div>
+    <div class="topic-card">
+      <h3>慢病与长期照护</h3>
+      <div class="tp-sub">照护是马拉松，别把照护者累垮</div>
+      <ul>
+        <li><b>慢病靠“管”不靠“治”</b>：按时吃药、家庭监测、定期复查，每年做一次用药核对。</li>
+        <li><b>失能或残障</b>：了解当地长期护理险、残疾人两项补贴、辅具补贴和居家改造补贴。</li>
+        <li><b>照护者也要休息</b>：家人排班、申请喘息服务，必要时请专业护工。</li>
+        <li><b>提前做无障碍改造</b>：扶手、坡道、护理床、防褥疮垫、防滑地面。</li>
+        <li><b>政策去哪问</b>：社区居委会、残联、医保局和 12345 都能给指引。</li>
+      </ul>
+      <div class="tp-foot">先保住照护者的工作和睡眠，才能长久照顾别人。</div>
+    </div>
+    <div class="topic-card">
+      <h3>劳动仲裁与维权</h3>
+      <div class="tp-sub">遇到欠薪、辞退、没合同，别慌也别签</div>
+      <ul>
+        <li><b>先留证据</b>：劳动合同、工牌、考勤、工资条/银行流水、工作群聊天、加班记录、录音（自己参与的谈话可录）。</li>
+        <li><b>公司让你签字要看清</b>：“自愿离职”“协商解除”“放弃社保”别乱签，签了会很难推翻。</li>
+        <li><b>被辞退</b>：要公司出具书面解除通知并写明理由；违法辞退可主张赔偿金（常说的 2N）。</li>
+        <li><b>欠薪</b>：先向劳动监察投诉（12333），也可申请劳动仲裁；仲裁不收费，一般 1 年内提出。</li>
+        <li><b>没签合同</b>：入职超过 1 个月未签书面合同，可主张最多 11 个月双倍工资差额（注意时效）。</li>
+        <li><b>工伤</b>：及时就医并保存病历，要求单位在 30 日内申请工伤认定，单位不办本人 1 年内可申请。</li>
+      </ul>
+      <div class="tp-foot">拿不准先拨 12348 法律援助热线；仲裁前把诉求和金额列成清单。</div>
+    </div>
+    <div class="topic-card">
+      <h3>孕产与托育</h3>
+      <div class="tp-sub">钱、假、医院、带娃，提前一年准备</div>
+      <ul>
+        <li><b>生育险和医保</b>：确认生育保险连续缴费时长，产检和住院尽量用医保/生育险结算，留好发票和出生证明。</li>
+        <li><b>产假与陪产假</b>：国家规定产假 98 天起，各地另有延长生育假和配偶陪产假、育儿假，按当地人口与计生条例执行。</li>
+        <li><b>产检别漏</b>：建档后按医生安排做唐筛/无创、糖耐、大排畸等；高龄或有基础病按医嘱加查。</li>
+        <li><b>产后情绪</b>：持续两周情绪低落、想哭、睡不着，可能是产后抑郁，及时告诉家人并去精神心理科。</li>
+        <li><b>托育与返岗</b>：提前看普惠托育、社区托班和单位托育；和伴侣写清夜间照护与周末分工。</li>
+        <li><b>儿童保险</b>：先给大人配齐，再给孩子买少儿医保 + 意外 + 百万医疗，别先买高额教育金。</li>
+      </ul>
+      <div class="tp-foot">各地生育津贴、育儿补贴差异大，以当地医保局、卫健委和 12345 答复为准。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 兜底求助 ===== -->
+<section class="help" id="help">
+  <div class="help-head">
+    <h2>遇到难处时：兜底求助</h2>
+    <p>指南教你怎么过得更好，这一块是万一掉下去时怎么接住自己。先把电话存进手机。</p>
+  </div>
+  <div class="help-grid">
+    <div class="help-card">
+      <h3>被欠薪、被辞退、劳动纠纷</h3>
+      <ol>
+        <li>先留证据：劳动合同、工资条、考勤记录、工作聊天记录、工牌照片都留好。</li>
+        <li>不要随便签“自愿离职”“放弃补偿”之类的文件。</li>
+        <li>先向单位所在地劳动保障监察投诉，或申请劳动仲裁（不收费）。</li>
+      </ol>
+      <div class="phones"><span>12333 人社咨询</span><span>12348 法律援助</span></div>
+    </div>
+    <div class="help-card">
+      <h3>失业、没钱、生活过不下去</h3>
+      <ol>
+        <li>先保吃饭和住处：砍掉所有非必要开销，能找亲友周转就先开口。</li>
+        <li>查看失业保险金：缴费满 1 年、非本人意愿失业可申领；记得续医保。</li>
+        <li>向户籍地或常住地社区/村委会申请临时救助、低保等社会救助。</li>
+      </ol>
+      <div class="phones"><span>12345 政务服务</span><span>当地民政局 / 社区</span></div>
+    </div>
+    <div class="help-card">
+      <h3>遇到诈骗、转账后发现不对</h3>
+      <ol>
+        <li>立刻停止转账，不点链接、不给验证码、不开屏幕共享。</li>
+        <li>保存聊天记录、转账凭证、对方账号，第一时间拨打 110 或 96110。</li>
+        <li>联系银行/支付平台客服尝试止付冻结，尽快到派出所报案。</li>
+      </ol>
+      <div class="phones"><span>110 报警</span><span>96110 反诈专线</span></div>
+    </div>
+    <div class="help-card">
+      <h3>急病、意外、人身危险</h3>
+      <ol>
+        <li>急病急救打 120，火警 119，交通事故 122，治安/人身危险打 110。</li>
+        <li>就医保留病历、诊断证明和所有票据，方便医保报销和商保理赔。</li>
+        <li>发生意外后第一时间联系保险公司报案，看清报销时限。</li>
+      </ol>
+      <div class="phones"><span>120 急救</span><span>110 / 119 / 122</span></div>
+    </div>
+    <div class="help-card">
+      <h3>家暴、被威胁、被骚扰</h3>
+      <ol>
+        <li>先离开危险环境，到安全的地方再处理其他事。</li>
+        <li>打 110 报警，去医院验伤留病历，保留聊天记录、录音和照片。</li>
+        <li>可向法院申请人身安全保护令，向妇联、社区寻求帮助。</li>
+      </ol>
+      <div class="phones"><span>110 报警</span><span>12338 妇女维权</span></div>
+    </div>
+    <div class="help-card">
+      <h3>心理扛不住、长期失眠焦虑</h3>
+      <ol>
+        <li>先找一个信得过的人说出来，别一个人硬扛。</li>
+        <li>去正规医院精神心理科或心理咨询机构评估，不丢人。</li>
+        <li>如果出现伤害自己的想法，立刻告诉身边人，拨打热线或 110。</li>
+      </ol>
+      <div class="phones"><span>12356 心理援助热线</span><span>当地危机干预热线</span></div>
+    </div>
+    <div class="help-card">
+      <h3>消费被坑、买到假货</h3>
+      <ol>
+        <li>保留订单、聊天记录、发票、商品照片和物流信息。</li>
+        <li>先跟商家和平台协商，协商不成向 12315 投诉举报。</li>
+        <li>金额较大、涉嫌诈骗的，直接报警并保存证据。</li>
+      </ol>
+      <div class="phones"><span>12315 消费者投诉</span><span>12345 政务服务</span></div>
+    </div>
+    <div class="help-card">
+      <h3>社保、医保、公积金办事</h3>
+      <ol>
+        <li>先查官方 App 或打 12333 问清楚所需材料和办理地点。</li>
+        <li>所有“交钱包办、代办补缴”的中介都别信，走官方窗口。</li>
+        <li>办完留存凭证和回执，定期核对缴费记录。</li>
+      </ol>
+      <div class="phones"><span>12333 人社</span><span>12329 公积金</span></div>
+    </div>
+    <div class="help-card">
+      <h3>打官司、写合同、遇到纠纷</h3>
+      <ol>
+        <li>先别急着签字或转账，把所有证据原件和聊天记录保存好。</li>
+        <li>拨打 12348 法律服务热线咨询，符合条件可申请免费法律援助。</li>
+        <li>涉及大额财产的，找正规律师事务所，先问清收费方式。</li>
+      </ol>
+      <div class="phones"><span>12348 法律援助</span><span>12368 法院热线</span></div>
+    </div>
+  </div>
+  <p class="ref-note">以上为全国常用公共服务号码，部分地区可能不同，具体以当地官方公布为准；紧急情况请直接拨打 110 / 120 / 119。</p>
+</section>
+
+<!-- ===== 不同路径怎么用 ===== -->
+<section class="paths" id="paths">
+  <div class="paths-head">
+    <h2>不走默认路线？这份指南这样改</h2>
+    <p>指南里的建议默认按“上学—工作—成家—养娃”的常见路线写。如果你走的是别的路，重点看这些调整。</p>
+  </div>
+  <div class="paths-grid">
+    <div class="path-card"><b>单身 / 不婚 / 丁克</b>把给孩子和家庭的钱，更多投到自己的养老储备、健康和兴趣上；保险受益人、遗嘱和意定监护要更早安排，朋友和社群就是你的“家人”。</div>
+    <div class="path-card"><b>读研 / 考公 / 体制内</b>读研要把“时间成本+机会成本”算进去；体制内收入稳定但涨幅有限，更要早做储蓄、别碰高杠杆，把稳定当优势而不是躺平的理由。</div>
+    <div class="path-card"><b>自由职业 / 个体户</b>社保医保自己续缴别断；至少存 6–12 个月生活费；收入高时先分出一笔“税和淡季基金”；合同、收款记录、发票都要留痕。</div>
+    <div class="path-card"><b>小城市 / 返乡生活</b>生活成本低是优势，但好医院、好学校、就业机会相对少；提前想清楚收入来源和就医需求，别为了“面子上大城市”硬撑高房租。</div>
+    <div class="path-card"><b>要照顾病人 / 老人</b>先保住自己的工作和睡眠，照护是马拉松；了解当地长期护理险、居家养老和喘息服务；和兄弟姐妹明确分工，必要时请专业护工。</div>
+    <div class="path-card"><b>离异 / 单亲家庭</b>先把抚养、财产、户口和保险受益人理清楚；现金流要更稳，应急金按 6–12 个月准备；别在孩子面前贬低对方，也别为补偿心理乱花钱。</div>
+  </div>
+</section>
+
+<button id="backTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+
+<!-- ===== 结尾 ===== -->
+<section class="outro">
+  <div>
+    <h2>拿不准一件事值不值，先问四句</h2>
+    <p>指南里的每一条，其实都是同一套算法：把寿命、时间、金钱、自由当成四样可以计算的资源。遇到纠结的选择，用下面四问过一遍，答案通常就清楚了。</p>
+    <p>还要记住一个总原则：<b style="color:#fff">先做减法，再做加法。</b>先停掉正在亏的事——熬夜、无效社交、自动续费、高风险投资、消耗你的人；再谈去做什么，性价比最高。</p>
+  </div>
+  <div class="four">
+    <div><b>花掉什么？</b>钱、时间、精力、健康，还是人情面子？</div>
+    <div><b>换回什么？</b>是长期复利，还是爽一下就没了的消耗？</div>
+    <div><b>证据有多硬？</b>是常识和大量经验，还是别人嘴里的“稳赚”？</div>
+    <div><b>不做会怎样？</b>很多“现在就得决定”的事，其实可以放 48 小时。</div>
+  </div>
+</section>
+
+<footer>
+  <div style="font-weight:700;color:var(--ink);margin-bottom:4px;font-family:var(--serif);">第 8 版 · 更新于 2026-12-17</div>
+  更新记录：初版 56 条 → 扩充至 83 条并补阶段速览 → 增补证据等级、量化速查表、兜底求助与路径适配 → 补 A 级具体出处、按年龄体检清单、年度复盘清单、三个数计算器与反面清单 → 新增 8 个专题板块、30 秒自测与章节导航 → 关键出处精确到具体文件页、手机端长卡折叠 → 83 条建议逐条补上“不适合”说明 → 本版补齐页面基本功：分享预览摘要、键盘焦点样式、手机端按钮与“不适合”字号加大、读屏可识别折叠状态、新增“打印 / 存 PDF”（打印时自动展开全部内容）。<br><br>
+  所有外链已于 2026-12-17 逐条访问核验；部分政府站点仅支持 http 访问，打开后显示“不安全”属正常现象。证据等级为编辑时参考性分级，不构成医疗、法律或投资建议；具体事项请以医生、律师、当地官方机构口径为准。求助电话为全国常用号码，部分地区可能不同。
+</footer>
+
+<script>
+/* ===== 数据：7 个阶段 · 81 条建议 ===== */
+const STAGES = [
+{
+  id:"s18", min:18, max:24, num:"01", range:"18–24 岁", name:"起步期",
+  thesis:"这个阶段最贵的是时间，最便宜的是试错。先把身体、技能和底子打好，别急着享受。",
+  brief:{
+    task:"练一项能换钱的技能；拿下通用证书；尽早独立办成几件事。",
+    money:"工资到手先存 10%–20%；不背消费贷；分清“想要”和“需要”。",
+    health:"睡够觉、每周运动、保护颈椎视力；医保一定不断缴。"
+  },
+  items:[
+    {t:"睡够 7–8 小时，别拿熬夜换效率", cost:"睡前少刷 1 小时手机", gain:"白天的精力、记忆力和稳定情绪", rate:"极高", tags:["free","quick","long"],
+      why:"年轻时熬夜的账，后面都要还：睡眠不足会直接影响注意力、免疫力和情绪。你以为熬夜多赚了两小时，其实第二天效率更低，还透支身体。",
+      steps:["固定起床时间，周末也别差超过 1 小时。","睡前一小时把手机放到够不着的地方，换成洗澡、看书。","下午 3 点后不喝咖啡和浓茶。"],
+      tip:"不要用“白天补觉”抵消通宵，补不回来，规律比睡多久更重要。"},
+    {t:"练一项能直接换钱的硬技能", cost:"每天 1 小时", gain:"找工作、涨薪的底气", rate:"极高", tags:["long"],
+      why:"表格、写作、剪辑、英语、AI 工具这类通用技能复利最长。它们不挑行业，走到哪都能用，比下班再去干一份纯体力零工更值。",
+      steps:["从 Excel 函数与数据透视表、公文写作、剪映、AI 办公里选一个。","连续练 90 天，每天至少 1 小时，边学边做。","做出 3 个能拿得出手的作品，存成一个文件夹。"],
+      tip:"别贪多，同一时间只练一样；能拿出作品比“学过”重要一百倍。"},
+    {t:"医保社保一定不断缴", cost:"每月几百元", gain:"生病住院不慌、养老有底", rate:"极高", tags:["major"],
+      why:"医保是普通人性价比最高的保障，断缴期间生病要全部自费，续上也常常有等待期；社保缴费年限还直接决定将来养老金和医保退休待遇。",
+      steps:["入职时看清劳动合同和五险一金缴纳记录，每月对一次工资条。","换工作空档期，以灵活就业人员身份自己续缴医保。","在微信、支付宝或当地社保 App 上查一次缴费记录。"],
+      tip:"别为每月多拿几百块现金答应“不交社保”，那是最亏的一笔交易。"},
+    {t:"第一笔负债不要用来消费", cost:"忍住一次冲动", gain:"不背利息、不毁征信", rate:"很高", tags:["avoid","free","quick"],
+      why:"网贷、分期、超前消费，买到手就开始贬值，利息却是实打实要还的。很多年轻人不是花光了钱，而是被“月供只要几百”骗着花掉了未来。",
+      steps:["想买超过 1000 元的东西，先放购物车 72 小时再决定。","关掉花呗、白条、小额网贷的默认支付和提额提醒。","真的需要分期，只用免息、且确定下个月能还清的。"],
+      tip:"凡是“零门槛、秒到账”的借款广告，默认不点，紧急用钱先找家人商量。"},
+    {t:"每周运动 150 分钟", cost:"每天 20 分钟", gain:"体态、精力，和以后少生病", rate:"极高", tags:["free","long"],
+      why:"现在练出来的肌肉、心肺和骨密度，是老了以后独立生活的本钱。运动还能缓解焦虑、改善睡眠，几乎是没有副作用的“万能药”。",
+      steps:["每周 5 天，每次快走或慢跑 30 分钟。","加两步：每周 2 次深蹲、俯卧撑、平板支撑等力量练习。","从能坚持的强度开始，不要第一天就跑到受伤。"],
+      tip:"平时久坐的人，先做到“每坐 1 小时起来活动 3 分钟”，比办健身卡管用。"},
+    {t:"趁早考下几张“通用门票”", cost:"几周时间 + 少量报名费", gain:"求职多几个选项", rate:"很高", tags:["major"],
+      why:"驾照、普通话、计算机基础、常用办公软件这些证书只花一次时间，一辈子都能用。等到要用再考，往往又贵又赶。",
+      steps:["列出手头能考的证书，按“使用频率”排序。","优先拿下驾照和一项办公技能证书。","在校或空档期集中时间考完。"],
+      tip:"别盲目报高价培训班；先用官方教材和免费网课自学，能考过就不花冤枉钱。"},
+    {t:"20 多岁多试错，但别一上来押上全部", cost:"几个月的业余时间", gain:"知道自己适合什么", rate:"很高", tags:["long"],
+      why:"这个年纪试错成本最低：没有房贷、没有孩子，换工作的代价就是几个月工资。不合适的工作、城市、方向，越早发现越便宜。",
+      steps:["用实习、兼职、小副业去验证一个方向，至少试 3 个月。","每次试完写一页复盘：喜欢什么、擅长什么、不想再做什么。","定一个期限，到期还不行就换，不无限期耗着。"],
+      tip:"试错不等于乱换：不要为了“体验生活”押上全部积蓄，也不要一年换 5 份工作把简历换花。"},
+    {t:"别为面子和合群花钱", cost:"少买几件品牌、少赴几次局", gain:"人生第一笔应急金", rate:"很高", tags:["free","long"],
+      why:"刚赚钱时的消费习惯会跟你很多年。为了合群买的单、为了面子换的手机，过了三个月没人记得，但钱是真的没了。",
+      steps:["每月发工资当天，先转走 10%–20% 到一张不常用的卡。","买东西前问自己：是“需要”还是“想让他们看见”？","聚餐、礼物设一个月度上限，超了就拒。"],
+      tip:"真正值得的人，不会因为你没请客就看不起你。"},
+    {t:"学会做饭和基本生活自理", cost:"每周学一道菜", gain:"省钱、吃得健康、不慌", rate:"很高", tags:["free","long"],
+      why:"外卖一顿二三十，自己做成本不到一半，还少油少盐。会做饭、会收拾屋子、会处理看病挂号这些事，是一个人独立的底气。",
+      steps:["先学 5 道拿手家常菜，能覆盖日常的一日三餐。","学会看食品保质期和配料表，少买高糖饮料和零食。","把水电燃气缴费、报修、挂号这些流程自己走通一遍。"],
+      tip:"合租或独居，先检查电线、燃气和门锁，安全比什么都重要。"},
+    {t:"保护颈椎、视力和腰", cost:"调整一次桌椅和习惯", gain:"少受十几年的慢性疼痛", rate:"很高", tags:["free","quick","long"],
+      why:"低头看手机、弓背坐电脑前，颈椎和腰椎的损耗是日积月累的，20 多岁落下的毛病，30 岁后会一直跟着你。",
+      steps:["手机举到接近视线高度，电脑屏幕上沿和眼睛齐平。","每 45 分钟起身活动一下，转转脖子、看看远处。","床垫和枕头别太软，睡醒不酸才算合适。"],
+      tip:"脖子疼、手麻持续不缓解，别去按摩店硬掰，先去医院骨科或康复科。"},
+    {t:"建立“三个账户”，再少的钱也分三份", cost:"半小时设置一次", gain:"一辈子不混账的财务习惯", rate:"很高", tags:["free","quick"],
+      why:"月光往往不是花得太多，而是钱全放在一个口袋里。分账户之后，“应急的钱”和“不能动的钱”自然就留住了。",
+      steps:["日常账户：放每月固定开销（房租、吃饭、交通）。","应急账户：单独一张卡，只进不出，目标是 3 个月生活费。","成长账户：每月固定几百元，专门用来学技能、考证、买书。"],
+      tip:"三个账户不要绑在同一张消费卡上，看不见的钱才存得住。"},
+    {t:"学会查证，不轻信短视频和广告", cost:"多花 5 分钟搜索", gain:"少交大量智商税、少被骗", rate:"很高", tags:["free","quick"],
+      why:"刚步入社会时最容易被“三天学会、月入过万、包治百病”割韭菜。大多数骗局靠的不是多高明，而是你不查证。",
+      steps:["遇到要交钱的信息，先搜“项目名 + 骗局/投诉”。","查政策、办事流程，优先看政府官网（.gov.cn）和官方公众号。","有人催你“今天最后一天”，默认先放下，明天再说。"],
+      tip:"任何先交押金、培训费、保证金的兼职，直接拒绝。"}
+  ]
+},
+{
+  id:"s25", min:25, max:30, num:"02", range:"25–30 岁", name:"探索期",
+  thesis:"开始把收入变成“资产”，而不是“流水”。身体、存款、能力，三样都要开始攒。",
+  brief:{
+    task:"攒应急金；选对赛道和岗位；把一门技能练到能卖钱。",
+    money:"强制储蓄 15%–20%；开始记账；理财只选看得懂的，远离高息和杠杆。",
+    health:"每年体检 + 洗牙；牙齿、颈椎、体重管理；规律作息别硬扛。"
+  },
+  items:[
+    {t:"先存够 3–6 个月生活费的应急金", cost:"每月先存下 10%–20%", gain:"失业、生病、搬家时不求人", rate:"极高", tags:["long"],
+      why:"应急金是所有选择的底气：有它，你才敢拒绝烂工作、烂老板和烂关系；没它，一份月薪不高但稳定的工作就能把你困住。",
+      steps:["算清每月必须花的钱（房租+吃饭+交通+话费）。","乘以 6，就是目标金额，放在货币基金或单独一张银行卡。","发工资当天自动转存，攒够之前不动。"],
+      tip:"应急金不能拿去买股票或定期理财，必须随时能取出来。"},
+    {t:"选工作看成长，不只看月薪差几百", cost:"可能要暂时吃点小亏", gain:"3 年后的身价", rate:"很高", tags:["major"],
+      why:"前十年最该攒的是可迁移的能力和能证明的作品，而不是每月多出的几百块。一份能让你涨本事的工作，两年后跳槽的涨幅超过你现在省下的所有差價。",
+      steps:["入职前问自己三个问题：一年后我会多会什么？同事厉害吗？公司赚钱吗？","优先选有带教、有项目可做、能写进简历的岗位。","每半年更新一次简历，看看自己多了哪些新东西。"],
+      tip:"但工资也不能低到影响生活，低于当地同岗位平均水平太多要慎重。"},
+    {t:"每年体检一次，牙齿问题趁早处理", cost:"几百元", gain:"小病不拖成大病", rate:"很高", tags:["quick","long"],
+      why:"牙病、颈椎、甲状腺、脂肪肝这些年轻人常见问题，早发现处理起来又便宜又省事；拖到疼得受不了再去看，往往要花几倍的钱和时间。",
+      steps:["每年做一次基础体检：血常规、肝肾功能、血脂血糖、腹部超声。","每半年到一年洗一次牙，发现蛀牙尽早补。","把每年的报告收在一个文件夹里，方便对比指标变化。"],
+      tip:"体检前 8–12 小时空腹，女生避开生理期做尿检；别买几千块的“高端套餐”，基础项目加医生建议的专项就够。"},
+    {t:"别碰高杠杆和高收益陷阱", cost:"一顿饭的时间", gain:"不亏掉辛苦攒下的本金", rate:"极高", tags:["avoid","free","quick"],
+      why:"“保本高收益”几乎都是骗局；炒币、赌博、荐股群、传销，碰一次可能回到起点。本金少的时候，最该学的是怎么不亏，而不是怎么暴富。",
+      steps:["承诺收益率明显高于银行存款还保本的，直接走开。","看不懂的产品不投，别人催着抢的不碰。","想投资，先拿小钱把存款、国债、宽基指数基金搞明白。"],
+      tip:"凡是拉你进群、喊你老师、晒盈利截图的“投资”，十有八九是杀猪盘。"},
+    {t:"大额支出和恋爱转账留痕", cost:"多留个心眼", gain:"出现纠纷时能说清楚", rate:"很高", tags:["avoid","major"],
+      why:"转账备注、借条、合同在关键时刻能保护你，不伤感情，只防万一。很多纠纷不是对方一开始就坏，而是感情变了之后说不清。",
+      steps:["恋爱期间的大额钱款转账备注“借款”或“共同生活支出”。","借钱给朋友写清金额、日期、还款时间，微信文字确认也算。","租房、消费、培训签合同前先看清违约条款。"],
+      tip:"不要因为“谈钱伤感情”就不写，真正伤感情的是事后扯不清。"},
+    {t:"开始长期储蓄：先跑通“存—管—投”", cost:"每月固定一点点", gain:"时间带来的复利", rate:"很高", tags:["long"],
+      why:"普通人最稳的理财就三件事：记账、选低费率的产品、长期持有，别频繁折腾。25 岁开始每月存 500，比 35 岁开始每月存 2000 还多。",
+      steps:["先记账 3 个月，找出最该砍的三项开销。","把每月结余的 50% 存定期或国债，50% 定投宽基指数基金。","一年只看两三次账户，别天天盯涨跌。"],
+      tip:"别把生活费和投资的钱混在一起；用闲钱投资，跌了也不影响生活。"},
+    {t:"学会拒绝，清理消耗型人际关系", cost:"一次不太舒服的对话", gain:"大量时间和情绪", rate:"很高", tags:["free","quick"],
+      why:"一个持续消耗你的人造成的损失，往往大于一个支持你的人带来的好处。总是让你内疚、占你便宜、背后说你坏话的人，早点远离。",
+      steps:["练习说“这个我帮不了”，不必解释太多，也不必内疚。","把总向你借钱、甩锅、倒垃圾情绪的人设为免打扰。","每月留 1–2 天完全属于自己的时间。"],
+      tip:"拒绝一次就翻脸的关系，本来也不值得维护。"},
+    {t:"用 AI 和自动化给自己多一双手", cost:"业余时间学几天", gain:"处理表格、写作、查资料的效率", rate:"很高", tags:["free","quick"],
+      why:"同样的活，别人两小时你二十分钟，省下的时间就是你的竞争力。AI 不会直接替你加工资，但会让你在裁员时更难被替代。",
+      steps:["先挑最常用的一个任务（整理表格、写周报、做汇总、写邮件），用 AI 完整跑通。","学会写清楚需求：给背景、给格式、给例子。","把好用的提示词存进备忘录，下次直接复用。"],
+      tip:"AI 给的数据和法律、医疗建议一定要核对来源，不能直接照抄上交。"},
+    {t:"每年更新一次简历，去面试 1–2 次", cost:"一个下午", gain:"知道自己值多少钱", rate:"高", tags:["quick","long"],
+      why:"等到被裁员再找工作最被动。平时去面一两次，能校准自己的市场价，也能知道外面的公司需要什么，顺便练练手。",
+      steps:["每年挑几家不一定要去的公司投递。","面完立刻记录对方问了什么、自己哪里答不上来。","根据面试暴露的短板，安排下一年的学习计划。"],
+      tip:"别在简历上造假，背景调查越来越常见；能证明的作品比形容词更有用。"},
+    {t:"租房和搬家，把合同看清楚", cost:"多花半小时看合同", gain:"押金不被坑、少吵架", rate:"很高", tags:["avoid","quick"],
+      why:"刚工作时搬家次数多，租房踩坑的代价不小：押金不退、二房东跑路、水电费虚高、家具坏了算你的。提前看清合同，能省下几个月的糟心。",
+      steps:["签合同前确认房东身份证和房产证（或授权委托书），拍照留底。","入住当天给房间、家电、水电气表拍照记录，发给房东确认。","写清押金退还条件、维修责任、提前退租怎么算。"],
+      tip:"房租尽量不超过月收入的 25%–30%；尽量不租“租金贷”或年付压降的房子。"},
+    {t:"了解几条劳动法底线", cost:"花一小时读一读", gain:"遇到事不被随便拿捏", rate:"很高", tags:["major","quick"],
+      why:"很多人被坑不是不想维权，而是不知道自己被坑了：试用期工资、加班费、不签合同的赔偿、随意辞退的补偿，法律都有明确规定。",
+      steps:["入职必须签劳动合同，试用期也要在合同里写明。","保留工资流水、考勤记录、工作聊天记录和加班证据。","被辞退时别急着签“自愿离职”，先问清楚补偿怎么算。"],
+      tip:"遇到纠纷，先打 12333 或到当地劳动仲裁委咨询，仲裁本身不收费。"},
+    {t:"建立信用意识，别把征信弄花", cost:"每年查一次", gain:"以后贷款、买房少被卡", rate:"很高", tags:["quick","long"],
+      why:"信用卡逾期、网贷多、频繁申请小额贷款，都会留在征信记录里，以后买房贷款、甚至部分工作背调都会看。年轻时顺手维护，以后省大麻烦。",
+      steps:["信用卡按时全额还款，别只还最低还款额。","关掉不用的网贷额度，不要随便点“测额度”。","每年通过官方渠道免费查 1–2 次个人信用报告。"],
+      tip:"不要替别人用自己的身份贷款或办卡，出了事责任在你。"}
+  ]
+},
+{
+  id:"s31", min:31, max:40, num:"03", range:"31–40 岁", name:"爬坡期",
+  thesis:"别摔大跟头，比跑得快更重要。收入在涨，责任也在涨，先把风险兜住。",
+  brief:{
+    task:"稳住现金流和职业；配齐家庭保障；提前安排父母养老和子女教育。",
+    money:"月供不超过家庭月收入 1/3；留 6–12 个月现金；先保障，后投资。",
+    health:"体检加项；管住血压血糖血脂；戒烟限酒；别用命换加班费。"
+  },
+  items:[
+    {t:"别裸辞，攒够 6–12 个月现金再动", cost:"多干几个月", gain:"选择工作的底气", rate:"极高", tags:["major"],
+      why:"没有收入的时候人容易慌，一慌就容易签下更差的 offer。中年找工作周期更长，6–12 个月的现金能让你不将就。",
+      steps:["先算清家庭每月固定开销（房贷、吃饭、孩子、保险）。","攒够 6–12 个月开销前，不因为一时委屈辞职。","一边上班一边投简历、面试，拿到 offer 再提离职。"],
+      tip:"如果已经辞职，立刻做三件事：续医保、砍掉非必要开销、设定每天固定的找工作时间。"},
+    {t:"买房量力而行", cost:"首付 + 每月月供", gain:"一个稳定的家", rate:"极高", tags:["major"],
+      why:"月供过高会榨干一家人的选择权：不敢换工作、不敢生病、不敢休息。房子是拿来住的，不是拿来赌的。",
+      steps:["月供不超过家庭月收入的 1/3，最好留出装修、家具和至少 6 个月月供的备用金。","别掏空双方父母的养老钱，也别为面子一步到位买太大的。","算清楚通勤时间、物业费、取暖费、学区和未来置换难度。"],
+      tip:"房价不会再像过去那样单边涨，买房前问自己：如果 5 年后原价卖不掉，我还愿意住吗？"},
+    {t:"配齐基础保障，先保大人后保小孩", cost:"每年预算内几千元", gain:"大病时不至于卖房", rate:"很高", tags:["major"],
+      why:"百万医疗、意外险、按需的重疾和寿险才是真保障；返还型、理财型保险别当投资买。家里谁赚钱最多，谁最该先保。",
+      steps:["全家先配医保和百万医疗险，几百块一年能报大额住院费。","家庭经济支柱加意外险、定期寿险和重疾险。","孩子的保险以医疗和意外为主，别先买理财险。"],
+      tip:"买保险前看清健康告知和免赔额，别听业务员口头承诺；每年保费别超过家庭年收入 10%。"},
+    {t:"别替人担保，别轻易借出大钱", cost:"一次拒绝的尴尬", gain:"不替别人背债", rate:"极高", tags:["avoid"],
+      why:"担保等于替人背债：对方不还，债主直接找你。借出去的大钱，借之前就当它收不回来，不然钱和情分可能一起没了。",
+      steps:["任何担保、共同借款、替人签字，先拒绝。","真要借：只借自己能承受损失的金额，写清借条和还款日期。","大额借款让家人也知道，别瞒着配偶。"],
+      tip:"对方说“就走个流程、不用你还”的时候，恰恰是最不能签的时候。"},
+    {t:"体检别省，该做的筛查按建议做", cost:"几百到上千元", gain:"早发现、早处理", rate:"很高", tags:["long"],
+      why:"40 岁前后是很多慢病和肿瘤筛查的分水岭。早期发现和晚期发现，花费和结果天差地别。",
+      steps:["每年基础体检：血压、血糖、血脂、肝肾功能、腹部超声、心电图。","按医生建议安排胃肠镜、乳腺/宫颈或肺部筛查。","异常指标别只看一眼就扔，按医嘱复查。"],
+      tip:"体检不是项目越多越好，针对年龄和家族史的项目最有价值。"},
+    {t:"做一份家庭应急清单", cost:"一个周末", gain:"遇事不抓瞎", rate:"很高", tags:["quick"],
+      why:"意外发生时，信息比钱还急：证件在哪、保单号多少、欠谁的钱、该联系谁。提前写好，家人不至于手忙脚乱。",
+      steps:["列出证件、银行卡、房产证、保单号、还款日和紧急联系人。","写清谁是紧急联系人，放在家人都知道的位置。","每半年更新一次，密码单独用保险柜或密码管理器保存。"],
+      tip:"不要把所有密码明文贴在一张纸上放在抽屉，至少分开存放。"},
+    {t:"给孩子的钱花在陪伴和习惯上", cost:"少报几个贵价班", gain:"更省心的孩子和更好的关系", rate:"很高", tags:[],
+      why:"昂贵早教和攀比兴趣班性价比很低；睡眠、阅读、运动习惯和父母的陪伴才影响一生。孩子最需要的不是最贵的课，而是被看见。",
+      steps:["每天留 30 分钟不看手机陪孩子，聊天、读书或一起运动。","兴趣班先试听再报，选孩子真喜欢的，一次别超过两个。","保证睡眠和户外时间，比多刷一套题重要。"],
+      tip:"别被家长群里的焦虑带着走，每个孩子节奏不同，比较只会让你和孩子都累。"},
+    {t:"留一门副业或第二收入来源", cost:"每周几小时", gain:"抗风险的底气", rate:"高", tags:["long"],
+      why:"35 岁以后职场不确定性上升，两条腿走路总比一条腿稳。副业不一定要赚大钱，关键是让你知道离开现在的公司也能活。",
+      steps:["从现有技能往外延伸：写作、PPT、表格、代账、翻译、剪辑、摄影都可以。","先用业余时间接 1–2 个小单，验证能不能收钱。","别影响主业，也别先交一大笔“加盟费、培训费”。"],
+      tip:"凡是先交钱才能做的副业，十有八九是割韭菜。"},
+    {t:"职场别赌气，别乱站队", cost:"忍住一次冲动", gain:"稳定的职业积累", rate:"高", tags:["avoid"],
+      why:"中年人翻脸的代价最高，逞一时之快可能丢掉多年的积累。圈子很小，口碑很贵，今天的同事明天可能是你的客户或面试官。",
+      steps:["重要沟通留文字记录，尤其是任务分工和承诺。","不参与办公室八卦和站队，保持专业、对事不对人。","真要离职也好好交接，别撕破脸。"],
+      tip:"遇到明显不公，先收集证据，再走正规渠道，不在群里发泄。"},
+    {t:"夫妻财务透明：共同账户 + 各自零花钱", cost:"一次坦诚的对话", gain:"少为钱吵架、家庭更稳", rate:"很高", tags:["major"],
+      why:"婚姻里很多矛盾不是没钱，而是“钱去哪了不知道”。透明的家庭账本能减少猜疑，也能一起应对突发情况。",
+      steps:["设一个家庭共同账户，双方按收入比例每月存钱，用于房贷、生活、孩子和储蓄。","各自保留一笔零花钱，互不干涉，不查小账。","每季度一起对一次账，看看收支和储蓄目标完成得怎么样。"],
+      tip:"大额支出、借贷、担保必须提前商量；别私自拿家庭存款去投资或借给亲戚。"},
+    {t:"父母的养老，早点商量、提前分工", cost:"一次家庭会议", gain:"父母老了不慌乱、兄弟姐妹不翻脸", rate:"很高", tags:["major"],
+      why:"父母年纪渐长，医疗、照护、住哪里、钱怎么出，这些问题不提前说清楚，等到生病住院时最容易手忙脚乱、亲人反目。",
+      steps:["和兄弟姐妹、父母一起聊清：父母的养老金、医保、存款大概情况。","分工：谁离家近负责跑腿，谁出钱，谁做医疗决策联系人。","提前了解当地医保报销、长期护理险和居家养老服务。"],
+      tip:"不要一个人硬扛，也不要临时甩锅；能出钱的出钱，能出力的出力，先说好。"},
+    {t:"手机和账号安全：别等被盗了才后悔", cost:"一小时设置", gain:"不被盗号、不被转走钱", rate:"很高", tags:["free","quick"],
+      why:"手机号、微信、支付宝、银行卡一旦被盗，损失可能是几年积蓄。很多盗刷不是黑客多厉害，而是密码重复、验证码乱给。",
+      steps:["重要账号（微信、支付宝、银行、邮箱）全部开启二次验证。","不同平台用不同密码，用密码管理器或本子记下来。","验证码、支付密码绝不告诉任何人，包括自称客服、警察的人。"],
+      tip:"手机丢了第一时间挂失手机号、冻结银行卡和支付宝、微信。"},
+    {t:"远离“鸡娃”焦虑和智商税课程", cost:"不跟风报班", gain:"省下几万块，也放过孩子和自己", rate:"很高", tags:["free","avoid"],
+      why:"很多高价早教、速成班、记忆课、天赋测评收割的就是家长的焦虑。孩子的成绩和未来，更多取决于家庭氛围、阅读习惯和持续努力，而不是报了多少班。",
+      steps:["报班前先查机构资质、退费规则和真实口碑。","一次只报一个真正需要的，别一口气交几年的钱。","先坚持 3 个月家庭阅读或运动，再考虑花钱报班。"],
+      tip:"凡是承诺“包提分、包上名校、过期不退”的，直接不报。"}
+  ]
+},
+{
+  id:"s41", min:41, max:50, num:"04", range:"41–50 岁", name:"守成期",
+  thesis:"少犯错，就是在赚钱。这个阶段亏一次大钱，很难再赚回来。",
+  brief:{
+    task:"守住本金和工作；把健康管起来；别替子女透支自己。",
+    money:"不熟悉的不投、不担保、不借大钱；留足医疗和养老备用金。",
+    health:"血压、血糖、血脂、骨密度每年查；戒烟限酒；开始做力量练习。"
+  },
+  items:[
+    {t:"不折腾：不熟的领域不重仓", cost:"放弃一个“机会”", gain:"保住本金", rate:"极高", tags:["avoid"],
+      why:"高息理财、养老项目、熟人集资、看不懂的投资，一律绕开。这个年纪最怕本金没了：上有老下有小，重来的时间不够了。",
+      steps:["任何“稳赚不赔、年化 10% 以上”的项目，默认是坑。","大额支出和投资先放 48 小时，再和家人商量。","只投自己看得懂、查得清、随时能取的东西。"],
+      tip:"熟人推荐、微信群里的“内部项目”、拉人头返利，更要警惕。"},
+    {t:"健康检查升级，更年期别硬扛", cost:"一年一次体检", gain:"后半程的生活质量", rate:"极高", tags:["long"],
+      why:"血压、血糖、血脂、骨密度和肿瘤筛查要按医嘱跟上；男女更年期的不适是真实的生理变化，看医生不丢人，硬扛反而影响情绪和健康。",
+      steps:["在基础体检上加：颈动脉超声、胃镜肠镜（按医嘱）、骨密度。","每天量一次血压，记在手机或本子上。","持续失眠、心慌、情绪低落、潮热等情况，去正规医院就诊。"],
+      tip:"别自己乱买保健品和“调理”疗程，先看医生，缺什么补什么。"},
+    {t:"先保自己的养老钱，再帮子女", cost:"可能被说“不惯孩子”", gain:"老了不看任何人脸色", rate:"极高", tags:["major"],
+      why:"子女的首付、创业，不该掏空自己的养老和医疗储备。你老了有钱，是全家人的底气；你老了伸手要钱，才是真正的负担。",
+      steps:["先把 3–5 年生活费 + 一笔医疗备用金锁定，不到万不得已不动。","帮子女只动用“闲钱”，并说清这是支持不是理所当然。","别拿自住房去给子女做抵押或担保。"],
+      tip:"帮是情分，不帮是本分；先把自己的晚年安排好，才是对子女最大的帮助。"},
+    {t:"开始学新东西，防大脑“生锈”", cost:"每天 30 分钟", gain:"更好的记忆力和反应速度", rate:"极高", tags:["long"],
+      why:"中年以后大脑同样需要锻炼。阅读、学外语、乐器、棋牌、运动、学新软件，都能帮助延缓认知衰退，还能让生活更有意思。",
+      steps:["选一样能长期坚持、最好还能认识新朋友的爱好。","每天固定 30 分钟，比如睡前读 20 页书、学 10 个外语单词。","每年学一个新技能，哪怕只是用会一个新软件。"],
+      tip:"别只刷短视频，被动接收信息不等于动脑。"},
+    {t:"酒局能推就推", cost:"一两次面子", gain:"肝、睡眠和血压", rate:"很高", tags:["free","quick"],
+      why:"中年以后代谢变慢，酒精对肝、胃、血压和睡眠的伤害比年轻时大得多，还有开车和酒后失言的风险。",
+      steps:["用开车、吃药、第二天要体检等理由提前说清楚。","实在推不掉，举杯意思一下，自己的杯子里是茶或水也行。","别劝酒，也别拼酒，伤的是自己的身体。"],
+      tip:"长期大量饮酒的人，别突然断酒，应在医生指导下逐渐减少。"},
+    {t:"整理一份家庭财务清单", cost:"一个周末", gain:"全家都心里有数", rate:"很高", tags:["quick"],
+      why:"万一顶梁柱出事，家人要知道有什么、欠什么、找谁。很多家庭不是没钱，而是钱和保单散落在各处，没人知道。",
+      steps:["列出资产：存款、房产、公积金、投资，分别存在哪家机构。","列出负债：房贷、车贷、信用卡，每月还款日和金额。","列出保单号、保险客服电话和紧急联系人，存在家人都知道的位置。"],
+      tip:"清单别写密码明文，密码另存；每年年初更新一次。"},
+    {t:"别替子女过度兜底", cost:"忍住包办的手", gain:"孩子独立，自己轻松", rate:"很高", tags:["major"],
+      why:"有边界的帮助才是帮忙，无底线的兜底会养出依赖：孩子闯祸你赔、创业你出、买房你出，最后你自己的晚年没人兜。",
+      steps:["借钱给子女也写清楚用途和怎么还。","不替子女还赌债、网贷，不参与高风险创业。","让子女自己承担选择的结果，比如换工作、结婚、生娃。"],
+      tip:"你可以给建议，但别替他们做决定，也别替他们买单。"},
+    {t:"学会防新型诈骗：AI 换脸、刷单、养老项目", cost:"半小时学习", gain:"保住半辈子积蓄", rate:"极高", tags:["free","quick","avoid"],
+      why:"骗子最爱盯有存款的中年人，手法每年都在更新：冒充领导、 AI 换脸视频、刷单返利、假客服退款、投资养老公寓。",
+      steps:["任何转账，先电话或当面核实，不要只看微信和视频。","陌生链接不点，验证码不给，屏幕共享不开。","手机装好国家反诈中心 App，开启来电预警。"],
+      tip:"凡是让你“保密、别告诉家人”的，一定是骗子；先挂电话，找家人商量。"},
+    {t:"给中年职业做个“B 计划”", cost:"每月半天", gain:"万一被优化也不慌", rate:"很高", tags:["long","major"],
+      why:"40 岁以后，公司变化、行业变化都可能让岗位消失。提前想好“如果明天没这份工作，我能干什么”，比临到头上再找出路从容得多。",
+      steps:["盘点自己最值钱的三项能力，看外面哪些岗位需要。","维护前同事、客户和同行的人脉，每年主动联系几位。","把经验沉淀成作品：方案、案例、课程、文章都可以。"],
+      tip:"别把全部身家和身份都绑在一家公司上，也别盲目借大钱创业。"},
+    {t:"戒烟、控盐控油控糖，从现在开始", cost:"一点口腹之欲", gain:"少得心脑血管病和糖尿病", rate:"极高", tags:["free","long"],
+      why:"这个年纪是高血压、糖尿病、心梗脑梗的高发起点，而它们大多和生活方式有关。现在改，比吃药划算得多。",
+      steps:["能戒烟就戒，实在戒不了先减量，并求助戒烟门诊。","做菜少放盐和油，少喝含糖饮料，少吃加工肉和油炸食品。","每周至少 3 次、每次 30 分钟以上的中等强度运动。"],
+      tip:"别信“红酒软化血管”，最安全的饮酒量是零。"},
+    {t:"颈肩腰腿疼别硬扛，去正规康复", cost:"一次正规检查", gain:"少受罪、少花冤枉钱", rate:"很高", tags:["quick"],
+      why:"中年人的颈椎、腰椎、肩膀大多有老毛病，乱按摩、暴力正骨可能加重损伤，正规医院康复科或物理治疗更安全有效。",
+      steps:["持续疼痛超过两周，或出现手麻、腿麻、无力，先去医院。","日常避免久坐、久低头，每小时起来活动一下。","在医生指导下做针对性拉伸和力量训练。"],
+      tip:"街边按摩店只适合放松，有明确病症去正规医疗机构。"},
+    {t:"开始认真规划退休倒计时", cost:"每年一次梳理", gain:"60 岁后不发慌", rate:"很高", tags:["major","long"],
+      why:"退休不是到点自动发生的事：养老金够不够、医保能不能终身享受、房贷还剩多少、要不要继续工作，都需要提前 10 年准备。",
+      steps:["查一次社保缴费记录，估算退休后大概能领多少。","算一算退休后的每月开销，看看缺口有多少。","把高息负债还清，适当增加存款和稳健资产比例。"],
+      tip:"别把养老钱投进高风险产品，也别交给任何“高返利养老项目”。"}
+  ]
+},
+{
+  id:"s51", min:51, max:60, num:"05", range:"51–60 岁", name:"转型期",
+  thesis:"提前把退休和健康的“底”铺好，比再多赚一点更重要。",
+  brief:{
+    task:"核对社保医保；降低负债；安排退休后的收入、住处和生活重心。",
+    money:"清偿高息债；养老钱独立存放；不碰高风险投资和陌生项目。",
+    health:"慢病按时复查；眼睛、牙齿、听力、关节；保持运动和社交。"
+  },
+  items:[
+    {t:"查清养老金和医保的缴费年限", cost:"一趟社保大厅或一个 App", gain:"退休待遇不出岔子", rate:"极高", tags:["major","quick"],
+      why:"缴费年限、视同缴费、补缴政策各地不同，早查早补，别等到退休才发现差几年。医保退休通常还要求累计缴费满一定年限，同样要提前核对。",
+      steps:["打 12333 或查当地社保 App，核对每一段缴费记录。","问清楚本地养老金领取条件和医保终身享受的年限要求。","有断缴或年限不够，按官方政策合规补缴，别找中介。"],
+      tip:"任何声称“交钱就能补缴、包过”的中介都别信，一切以社保大厅口径为准。"},
+    {t:"还清高息负债，降低固定支出", cost:"几年省吃俭用", gain:"退休后的轻松", rate:"很高", tags:["major","long"],
+      why:"退休后收入会下降，固定开销越低，日子越稳。信用卡、消费贷的高利息，会在你最不该花钱的时候继续扣。",
+      steps:["列出所有债务和利率，优先还利率最高的。","停掉用不上的自动续费、会员和保险附加项。","大额消费前问自己：是真的需要，还是一时冲动？"],
+      tip:"别借新债还旧债，也别用养老钱去补生意窟窿。"},
+    {t:"留足自己的养老和医疗钱", cost:"拒绝一次“全给孩子”的心软", gain:"老年的底气", rate:"极高", tags:["major"],
+      why:"伸手向子女要钱，往往是从“帮忙”变成“为难”的开始。给子女买房、创业，不能动你的养老底仓。",
+      steps:["设一个不到万不得已不动用的养老账户。","预留至少 10 万元以上的医疗应急金（按家庭情况调整）。","把大部分钱放在存款、国债等本金安全的地方。"],
+      tip:"别把房子过户给子女后再指望“他们会养我”，口头承诺靠不住。"},
+    {t:"培养一个能玩到 80 岁的爱好", cost:"每月一点钱和时间", gain:"不孤独、不抑郁", rate:"很高", tags:["long"],
+      why:"退休后最大的风险之一是失去社交和被需要感。爱好要趁还在上班时养，退休后才有退路。",
+      steps:["从广场舞、钓鱼、合唱、书法、种花、摄影、志愿服务里选。","找一群固定的伙伴，每周至少见一次。","别只在家看电视，多出门、多和人说话。"],
+      tip:"尽量选低成本的爱好，别一上来买几万块的装备。"},
+    {t:"学用智能手机和 AI，跟上时代", cost:"每周请教一次", gain:"生活方便，少被骗", rate:"很高", tags:["quick","long"],
+      why:"会用导航、挂号、打车、视频通话、线上支付，生活质量完全不一样；会用 AI 查资料、写东西，还能省很多事。",
+      steps:["让子女或朋友教你最常用的 5 个功能：挂号、打车、导航、视频通话、支付。","把常用功能放在手机桌面最显眼的位置，写大字。","学会用手机拍照搜答案、语音输入，减少打字困难。"],
+      tip:"只从手机应用商店下载软件，不扫陌生二维码，不装陌生人推荐的 App。"},
+    {t:"提前安排：遗嘱、财产清单、意定监护", cost:"一次公证，几百元", gain:"省去家人以后的麻烦", rate:"很高", tags:["major"],
+      why:"提前安排最省钱也最省事，还能避免家人之间起纠纷。很多事情不是不吉利，是负责任。",
+      steps:["先列一份财产清单：房产、存款、投资、债权债务。","到公证处咨询遗嘱、意定监护的办理方式和效力。","把安排告诉关键家人，把文件放在大家都知道的位置。"],
+      tip:"涉及大额财产，最好到公证处办理，别只写一张纸条。"},
+    {t:"眼睛、牙齿、听力、关节别拖", cost:"一次检查", gain:"晚年的独立生活能力", rate:"很高", tags:["long"],
+      why:"老花、白内障、牙松动、听力下降、膝关节疼，都会影响自己能不能照顾自己。早处理，花小钱、少受罪。",
+      steps:["每年做一次眼科和口腔检查。","视力、听力影响生活就及时配镜或助听器。","关节疼别硬扛，控制体重，去医院康复科评估。"],
+      tip:"别信“老花眼不用治、听力不用查”，拖久了大脑会退化得更快。"},
+    {t:"接受职业“下半场”，平稳过渡", cost:"放下一点面子", gain:"从“硬拼”到“稳走”", rate:"高", tags:[],
+      why:"不必再和年轻人硬拼加班，用经验换钱更从容。适当降速不是失败，是换一种方式继续创造价值。",
+      steps:["盘点自己的经验：会带人、会做方案、会处理复杂关系，都是财富。","考虑带新人、做顾问、做培训、接自由项目或转向轻体力岗位。","提前 2–3 年规划过渡，别等到被裁才想退路。"],
+      tip:"别为了面子硬撑高压岗位，健康比头衔值钱。"},
+    {t:"学会当“空巢父母”，重新经营夫妻关系", cost:"放下一点控制欲", gain:"晚年不孤单，关系更轻松", rate:"很高", tags:[],
+      why:"孩子长大独立后，夫妻俩突然要整天面对彼此。提前找回共同爱好、给彼此空间，比把全部重心压在子女身上更健康。",
+      steps:["和伴侣约一次“以后想过什么样的日子”的聊天。","培养一项两个人能一起做的活动：散步、旅游、做饭、养花。","给子女打电话有度，别把空巢焦虑转成对孩子的催婚催生。"],
+      tip:"别把“我都是为你好”挂在嘴边，子女有他们的生活节奏。"},
+    {t:"慢病管理：家里备个血压计，按时复查", cost:"一台血压计 + 定期复查", gain:"把慢病控制住，少住院", rate:"很高", tags:["long"],
+      why:"高血压、糖尿病、高血脂这些慢病，控制得好可以和平共处几十年，控制不好就是心梗、脑梗、肾病。关键不是治一次，而是长期管。",
+      steps:["每天固定时间量血压、血糖，记在本子或手机上。","按医生要求按时吃药，不自行停药、换药、减量。","每 3–6 个月复查一次，根据结果让医生调整方案。"],
+      tip:"别听邻居推荐的偏方和保健品，慢病用药一定要听正规医院医生的。"},
+    {t:"提前了解本地养老资源", cost:"一次咨询、一次走访", gain:"年老时多几条退路", rate:"很高", tags:["quick"],
+      why:"社区食堂、日间照料中心、居家养老服务、适老化改造补贴、长期护理险，很多政策不少人不知道，到了需要时才发现。",
+      steps:["去所在社区居委会问问本地有哪些养老服务。","了解当地长期护理险、高龄补贴、适老化改造补贴的申请条件。","实地看 1–2 家附近的养老院，心里有个数。"],
+      tip:"别等失能了才临时找机构，提前了解，和家人一起商量。"},
+    {t:"别信“高息养老理财、以房养老”骗局", cost:"拒绝一次诱惑", gain:"保住养老本", rate:"极高", tags:["avoid","quick"],
+      why:"退休前后手头有钱、又怕养老钱不够，最容易被“高额回报、养老公寓、以房养老、保健品讲座”盯上，一骗就是几十万上百万。",
+      steps:["不参加免费旅游、免费体检、送礼品为名的推销会。","任何“高息保本”的养老项目、以房养老产品，先问子女或官方机构。","大额转账至少隔一晚，告诉家人后再决定。"],
+      tip:"天上不会掉馅饼，年化超过 6% 还保本的项目，基本上就是骗局。"}
+  ]
+},
+{
+  id:"s61", min:61, max:70, num:"06", range:"60–70 岁", name:"享受期",
+  thesis:"花得动、走得动、有人陪。这个阶段最该投资的是身体和关系。",
+  brief:{
+    task:"保住身体功能；安排好退休生活；处理好与子女的边界。",
+    money:"该花就花，但留足医疗和养老备用金；大额支出先缓一天。",
+    health:"走路 + 力量；打疫苗；防跌倒；慢病药按时吃。"
+  },
+  items:[
+    {t:"每天走路，每周两次力量练习", cost:"每天 30 分钟", gain:"不跌倒、走得远", rate:"极高", tags:["free","long"],
+      why:"肌肉和平衡能力是老年人最值钱的资产。防跌倒比吃任何保健品都管用，而力量练习是保住肌肉最直接的办法。",
+      steps:["每天快走 30 分钟，走到微微出汗、心跳加快。","每周 2 次简单力量练习：靠墙半蹲、扶椅抬腿、弹力带拉伸。","量力而行，有不舒服马上停下休息。"],
+      tip:"膝盖不好就选游泳、骑固定自行车或坐姿运动，别硬爬山。"},
+    {t:"疫苗按医嘱打", cost:"几十到上百元", gain:"少得重病", rate:"很高", tags:["quick"],
+      why:"老年人免疫力下降，流感、肺炎、带状疱疹等疾病一旦得上，症状更重、恢复更慢，疫苗是性价比很高的预防手段。",
+      steps:["到社区卫生服务中心咨询流感、肺炎、带状疱疹疫苗。","按医生建议的时间接种，带上病历和过敏史。","接种后留观 30 分钟，当天别剧烈运动。"],
+      tip:"正在发热或慢病急性发作期先别打，接种前如实告诉医生病史。"},
+    {t:"花小钱改造家里，防跌倒", cost:"几百元", gain:"避免骨折", rate:"极高", tags:["quick"],
+      why:"一次髋部骨折，可能让一个老人从此失去独立生活的能力，甚至引发一系列并发症。而防跌倒的改造，花不了多少钱。",
+      steps:["浴室铺防滑垫，马桶旁、淋浴处装扶手。","卧室到卫生间装夜灯，过道清掉电线和杂物。","换掉太滑的拖鞋，选合脚、鞋底有防滑纹的鞋。"],
+      tip:"夜里起床先坐 30 秒再站起来，避免突然起身头晕摔倒。"},
+    {t:"该花就花，别抠到亏待自己", cost:"适当消费", gain:"营养、健康和开心", rate:"很高", tags:[],
+      why:"省钱省到吃不好、有病不看，最后往往花得更多。这个阶段，钱花在让自己健康、舒服的地方，最值。",
+      steps:["给自己设一个每月的“开心预算”，花完不心疼。","吃够优质蛋白，买新鲜蔬果，不总吃剩菜。","想去的近处走走、想见的老友见见，别总说“以后再说”。"],
+      tip:"但别乱买保健品和“神药”，买之前先问医生或子女。"},
+    {t:"大额支出先缓一天", cost:"24 小时", gain:"不被骗、不后悔", rate:"极高", tags:["avoid","quick"],
+      why:"保健品、理财、投资养老项目的推销最爱找老年人，套路是热情、送礼、制造紧迫感。给自己 24 小时冷静期，大多数骗局都能识破。",
+      steps:["超过一两千元的支出，先告诉家人，第二天再决定。","不贪免费鸡蛋、免费旅游、免费体检的小便宜。","不轻易在手机上点陌生链接、扫陌生二维码。"],
+      tip:"凡是让你“别告诉子女”的，百分之百没安好心。"},
+    {t:"慢性病药别自行停，定期复查", cost:"按时吃药", gain:"病情稳定，少住院", rate:"极高", tags:["long"],
+      why:"高血压、糖尿病、冠心病等慢性病，自己停药、减药很容易导致血压血糖反弹，甚至引发中风、心梗。",
+      steps:["用闹钟或分格药盒提醒，每天按时吃药。","药快吃完前提前配，别断药。","按医生约定的时间复诊，带上平时的血压血糖记录。"],
+      tip:"感觉“好了”不代表可以停药，能不能减药要听医生的。"},
+    {t:"保持每周 2–3 次社交", cost:"一点时间", gain:"好心情和好脑子", rate:"很高", tags:["long"],
+      why:"孤独对健康的伤害不比抽烟小，人需要被看见、被需要。有朋友、有活动、有期待，老得慢。",
+      steps:["和老友约固定的聚会、下棋、跳广场舞或一起散步。","参加社区活动、老年大学、兴趣班，认识新朋友。","主动给子女、亲戚打电话，别等着别人来联系你。"],
+      tip:"如果持续情绪低落、失眠、不想出门超过两周，要告诉家人并看医生。"},
+    {t:"每年查一次眼睛、牙齿和听力", cost:"一次检查", gain:"保持独立生活能力", rate:"很高", tags:["long"],
+      why:"看不清、听不清、咬不动，看似小问题，却会让人不敢出门、不愿说话、吃不好饭，进而影响大脑和情绪。",
+      steps:["每年做一次眼科、口腔和听力检查。","该配老花镜就配，该装助听器就装，别嫌麻烦。","缺牙及时修复，牙不好会影响消化和营养。"],
+      tip:"别随便在地摊买老花镜，度数不合适反而伤眼。"},
+    {t:"出门量力而行，旅游别赶路", cost:"选慢一点的行程", gain:"玩得开心、不伤身体", rate:"很高", tags:["quick"],
+      why:"这个年纪旅游最怕劳累和意外。低价团、购物团、特种兵式赶景点，对老人来说不是享受，是折腾。",
+      steps:["选正规旅行社，看清行程安排和是否有购物点。","每天安排松一点，留出休息时间，带好常用药。","出行前了解目的地医保结算和紧急联系方式。"],
+      tip:"买一份短期旅游意外险，几十块钱，图个安心。"},
+    {t:"带娃帮忙量力而行，先说清边界", cost:"提前沟通", gain:"不被累垮，也不落埋怨", rate:"很高", tags:["major"],
+      why:"很多老人退休后成了“免费保姆”，累出一身病还落不到好。帮忙带孙辈是情分，不是义务，提前说清楚更长久。",
+      steps:["先和子女说好自己的身体状况和能帮到什么程度。","写清时间：比如周一到周五白天，晚上和周末归自己休息。","育儿观念有分歧，听子女的为主，实在接受不了就少参与。"],
+      tip:"别把自己的养老钱全贴补到子女小家里，留好自己的退路。"},
+    {t:"数字生活学会这几样，少跑腿少受骗", cost:"一次学习", gain:"挂号、买菜、打车不求人", rate:"很高", tags:["quick"],
+      why:"会用手机挂号、查医保码、打车、买菜、视频通话，生活方便很多；同时知道常见骗局，也能少踩坑。",
+      steps:["学会用手机挂号、查医保电子凭证、打车、导航。","学会让子女远程帮忙或教自己操作。","记住一条：要验证码、让转账的，都是骗子。"],
+      tip:"手机设置大字体、大音量，支付设置限额和指纹确认，更安全。"}
+  ]
+},
+{
+  id:"s70", min:71, max:120, num:"07", range:"70 岁以上", name:"安稳期",
+  thesis:"安全第一，开心第二，其它都靠后。能自己照顾自己，就是最大的福气。",
+  brief:{
+    task:"防跌倒、防呛噎、防被骗；把重要信息和医疗意愿告诉家人。",
+    money:"守住养老钱；大额支出和家人商量；不碰高息和保健品。",
+    health:"吃够蛋白质、多晒太阳；按时吃药；定期复查；保持社交。"
+  },
+  items:[
+    {t:"不爬高、不搬重物、不勉强独行", cost:"放下逞强", gain:"不摔跤、不受伤", rate:"极高", tags:["free"],
+      why:"这个年纪一次跌倒或者拉伤，都可能是大事：骨折卧床可能引发肺炎、血栓，身体状况急转直下。",
+      steps:["换灯泡、搬东西、修家具，找人或花钱解决，不丢人。","出门尽量有人陪，带好手机和写有联系人电话的卡片。","下雨下雪天尽量不出远门。"],
+      tip:"家里备一个紧急呼叫器或把手机设为一键拨号，放在随手能拿到的地方。"},
+    {t:"居家适老化再检查一遍", cost:"一点钱", gain:"生活自理得更久", rate:"很高", tags:["quick"],
+      why:"扶手、防滑、合适的坐便器和床边护栏，能实实在在减少意外，让老人能自己上厕所、洗澡、起床。",
+      steps:["让子女陪着把家里走一遍，把危险的地方都改掉。","浴室、床边、过道都装上合适高度的扶手。","蹲便改坐便，或加装坐便椅；门槛尽量做平。"],
+      tip:"不要为了省钱自己动手装扶手，找专业人员安装更牢靠。"},
+    {t:"吃好睡好，蛋白质别缺", cost:"注意饮食搭配", gain:"肌肉不流失、恢复快", rate:"很高", tags:["long"],
+      why:"营养不良和肌少症在老年人里很常见，很多老人吃得太素、太少，导致没力气、容易摔、生病恢复慢。",
+      steps:["每天吃够蛋白质：鸡蛋、牛奶、豆制品、鱼虾、瘦肉轮着吃。","少量多餐，食物做软烂一点，方便咀嚼和消化。","多喝水，多吃蔬菜水果，防便秘；天气好时晒晒太阳。"],
+      tip:"如果体重明显下降、没胃口，及时去医院营养科或老年科看看，别只喝粥。"},
+    {t:"重要信息让家人知道", cost:"一次整理", gain:"紧急时不误事", rate:"很高", tags:["quick"],
+      why:"证件、银行卡、密码、常用医生联系方式，突发情况时家人要知道去哪找、找谁。",
+      steps:["把身份证、医保卡、银行卡、病历放在固定的文件袋里。","把紧急联系人电话写在纸上，贴在家里显眼位置。","告诉子女放文件的位置和常用密码（密码可单独密封保存）。"],
+      tip:"不要把密码直接写在银行卡背面，分开存放更安全。"},
+    {t:"提前说清自己的医疗意愿", cost:"一次坦诚的谈话", gain:"少受不必要的苦", rate:"很高", tags:["major"],
+      why:"要不要抢救、插管、进 ICU，提前说清楚，比让家人临时猜要好。这也是对子女的一种体谅。",
+      steps:["和家人平静地聊一次：我希望怎样度过最后阶段。","把想法写下来，必要时到公证处办理或咨询当地医疗机构。","把决定的文件交给信任的家人保管。"],
+      tip:"如果改变主意，及时更新文件，并告诉家人。"},
+    {t:"保持联系，多说话多出门", cost:"每天一个电话或一次串门", gain:"防抑郁、防认知衰退", rate:"很高", tags:["free","long"],
+      why:"社交和运动一样重要，有事做、有人惦记，人老得慢。长期孤独会增加抑郁和认知障碍的风险。",
+      steps:["和子女、老友约好固定的通话或见面时间。","养个宠物、种点花草，给自己找点日常牵挂。","参加社区活动、老年大学，别总闷在家里。"],
+      tip:"如果发现自己或家人记忆力明显下降、脾气变化大，尽早去神经内科或记忆门诊。"},
+    {t:"警惕所有“保本高息、包治百病、中奖”", cost:"不轻信", gain:"保住养老钱", rate:"极高", tags:["avoid","quick"],
+      why:"骗子盯的就是有退休金的老人，话术一套接一套：免费体检、专家义诊、养老公寓、高息理财、中奖交税。",
+      steps:["遇到要钱的事，先挂电话，先问子女，先等一等。","不参加免费旅游、免费讲座、送鸡蛋礼品的推销活动。","不贪小便宜，不信“神药”“秘方”。"],
+      tip:"凡是让您保密、不让告诉子女的，一定是骗子。"},
+    {t:"牙口、吞咽和营养要留神", cost:"一次检查", gain:"吃得下、不呛咳", rate:"很高", tags:["long"],
+      why:"老年人牙齿不好、吞咽功能下降，容易呛咳、误吸引发肺炎，也容易营养跟不上。",
+      steps:["缺牙及时镶牙，保持牙齿清洁。","吃饭细嚼慢咽，少说话，不边吃边笑。","经常呛咳、痰多、反复肺炎，及时就医做吞咽评估。"],
+      tip:"喝水容易呛的老人，可以在医生指导下用增稠剂，或调整体位。"},
+    {t:"该用辅助工具就用，不丢人", cost:"一副拐杖或助行器", gain:"走得稳、走得远", rate:"很高", tags:["quick"],
+      why:"拄拐杖、用助行器、戴助听器，不是为了显得“老了”，而是为了安全、独立，少受罪。",
+      steps:["腿脚不稳就配拐杖或助行器，合适的高度很关键。","听力不好尽早配助听器，别越拖越听不见。","夜里起夜用床头灯和扶手，别摸黑走路。"],
+      tip:"别觉得“用了就离不开了”，不用反而更容易摔。"},
+    {t:"和家人提前商量照护安排", cost:"一次家庭会议", gain:"需要时有人管、不慌乱", rate:"很高", tags:["major"],
+      why:"万一身体不能完全自理，是居家养老、请护工还是去养老机构？费用怎么出？谁来做主？早商量好，比临时抓瞎强。",
+      steps:["和子女一起了解周边养老院、居家护理服务的价格。","说清楚自己的意愿：愿意住在哪里，希望孩子怎么照顾。","了解长期护理保险、高龄补贴等本地政策。"],
+      tip:"别因为怕拖累子女就什么都不说，坦诚沟通反而能减轻大家的负担。"},
+    {t:"保持规律作息，动一动、乐一乐", cost:"每天一点时间", gain:"有质量的每一天", rate:"很高", tags:["free","long"],
+      why:"晚年最宝贵的是还能自由活动、能吃能睡、有人说话。每天动一动、晒晒太阳、跟人说说话，就是最好的养生。",
+      steps:["按时起床、午休一小会儿、晚上早点睡。","每天做做力所能及的事：散步、浇花、买菜、听戏。","给自己找点小目标，比如每周学会一个新菜、读完一本书。"],
+      tip:"别轻信保健品推销，身体不舒服先看医生，定期体检。"}
+  ]
+}
+];
+</script>
+
+<script>
+/* ===== 证据等级与依据（与条目的顺序一一对应） ===== */
+const EVIDENCE = {
+  s18:[
+    ["A","国家卫健委《健康中国行动（2019—2030年）》：成人每日平均睡眠时间 7–8 小时；美国睡眠医学会建议成人 7–9 小时。"],
+    ["B","教育与就业研究普遍显示：可迁移技能与长期收入、就业稳定性正相关。"],
+    ["A","《中华人民共和国社会保险法》（2018 修正）：职工应参加职工基本医疗保险，用人单位应依法缴纳。"],
+    ["B","消费金融监管与理财常识：超前消费、高息分期会显著加重还款负担。"],
+    ["A","世界卫生组织《身体活动和久坐行为指南》（2020）：成人每周 150–300 分钟中等强度有氧活动，加 2 天肌肉强化活动。"],
+    ["B","招聘市场经验：证书是敲门砖，能加分但不等于能力。"],
+    ["C","职业发展经验：年轻时试错成本相对较低，但需设期限。"],
+    ["C","消费心理学与生活经验：攀比型消费带来的满足感消退很快。"],
+    ["B","营养与家庭经济常识：在家做饭更容易控制油盐糖，成本也更低。"],
+    ["B","职业健康与骨科、眼科共识：长期低头久坐与颈肩不适、视疲劳相关。"],
+    ["C","个人理财经验：分账户预算法，减少混账和月光。"],
+    ["C","媒介素养与反诈常识：多方核实能显著降低受骗概率。"],
+  ],
+  s25:[
+    ["B","家庭理财通行原则：建议先准备 3–6 个月必要生活费作为应急金。"],
+    ["B","职业发展研究与经验：职业早期成长速度和技能积累影响长期收入。"],
+    ["B","预防医学共识：成年人定期体检，每 6–12 个月洗牙一次有益口腔健康。"],
+    ["B","金融监管与司法案例：承诺高收益还保本的项目多为非法集资或诈骗。"],
+    ["B","《民法典》与司法实践：转账备注、借条、合同是重要证据。"],
+    ["B","长期投资常识：低成本、分散化、长期持有，避免频繁交易。"],
+    ["B","心理学研究：长期消耗型关系与压力、抑郁风险相关，社会支持有益健康。"],
+    ["B","职业技能趋势：会用 AI 工具能提升常见办公任务效率。"],
+    ["C","求职经验：定期面试可校准市场价、发现能力短板。"],
+    ["B","《民法典》租赁合同规则与常见租房纠纷案例。"],
+    ["A","《中华人民共和国劳动法》《劳动合同法》（2012 修正）：建立劳动关系应订立书面劳动合同，试用期、工资、解除均有明确规定。"],
+    ["B","征信管理与金融常识：逾期和频繁网贷会影响后续贷款与信用评估。"],
+  ],
+  s31:[
+    ["B","个人财务常识：应急储备可降低失业对家庭现金流的冲击。"],
+    ["B","住房金融常识与监管提示：月供收入比通常建议不超过三分之一。"],
+    ["B","保险原理与监管提示：先保障后理财、先大人后小孩、先保额后期限。"],
+    ["A","《中华人民共和国民法典》第三编第十三章“保证合同”：保证人应按约定承担保证责任。"],
+    ["A","国家卫健委《癌症防治核心信息及知识要点》与常见癌症筛查指南：40 岁起按年龄和风险做胃肠镜、乳腺/宫颈等针对性筛查。"],
+    ["B","家庭应急管理常识：关键信息集中整理可减少突发事件损失。"],
+    ["B","儿童发展研究：亲子互动、睡眠、阅读和运动对儿童发展有重要作用。"],
+    ["C","职业风险分散经验：第二收入来源可提高抗风险能力。"],
+    ["C","职场经验：留痕、就事论事、好聚好散有利于长期口碑。"],
+    ["C","家庭理财经验：共同账户加各自零花钱，减少猜疑和冲突。"],
+    ["B","老龄政策与家庭照护经验：提前沟通分工可避免照护危机。"],
+    ["B","网络安全常识：二次验证、密码不复用能大幅降低盗号风险。"],
+    ["C","教育消费经验：高价早教和速成班的实际效果常被夸大。"],
+  ],
+  s41:[
+    ["B","投资风险常识：不懂不投、分散风险，避免重仓单一资产。"],
+    ["A","《中国高血压防治指南》《中国2型糖尿病防治指南》：中年后应定期监测血压、血糖、血脂，并按风险做肿瘤筛查。"],
+    ["B","养老金融常识：养老资金应优先保本、保流动性，与高风险投资隔离。"],
+    ["B","认知老化研究：阅读、学习、社交和运动有助于延缓认知下降。"],
+    ["A","世界卫生组织国际癌症研究机构（IARC）：酒精饮料中的乙醇为 1 类致癌物；医学共识是不存在“安全饮酒量”。"],
+    ["B","家庭财务规划常识：资产、负债、保单和紧急联系人应集中记录。"],
+    ["C","家庭教育与财务边界经验：无底线兜底容易养出依赖。"],
+    ["B","公安机关反诈提示：冒充客服、领导、AI 换脸等诈骗高发。"],
+    ["C","职业规划经验：提前准备 B 计划可降低失业冲击。"],
+    ["A","中国营养学会《中国居民膳食指南（2022）》：成人每天食盐不超过 5 克，烹调油 25–30 克，添加糖最好控制在 25 克以下。"],
+    ["B","临床康复共识：持续疼痛或麻木应先就医评估，避免暴力按摩。"],
+    ["B","社保与退休规划常识：提前核对缴费年限和养老金缺口。"],
+  ],
+  s51:[
+    ["A","《中华人民共和国社会保险法》及各地医保退休政策：领取养老金和享受退休医保待遇，通常要求累计缴费达到规定年限。"],
+    ["B","债务管理常识：优先偿还高息负债，避免借新还旧。"],
+    ["B","养老规划共识：养老和医疗储备应与高风险投资隔离。"],
+    ["B","老年社会学与心理学研究：兴趣爱好和社交活动有助心理健康。"],
+    ["C","数字生活经验：学会常用手机功能能提升生活便利与安全感。"],
+    ["A","《中华人民共和国民法典》继承编（2021 年施行）：遗嘱形式与效力有明确规定；成年人可书面确定意定监护人。"],
+    ["B","老年健康共识：视力、听力、口腔问题会影响生活质量和认知。"],
+    ["C","职业发展经验：中年后从拼体力转向拼经验是常见路径。"],
+    ["C","家庭心理学经验：空巢期夫妻需要重新建立共同生活重心。"],
+    ["A","《中国高血压防治指南》《中国2型糖尿病防治指南》：长期规律服药、家庭监测和定期随访是控制慢病的关键。"],
+    ["B","民政养老服务政策：社区养老、长期护理险、适老化改造等可按当地政策申请。"],
+    ["B","反诈与监管提示：以房养老、高息养老理财是涉老诈骗高发领域。"],
+  ],
+  s61:[
+    ["A","世界卫生组织《身体活动和久坐行为指南》（2020）及老年医学共识：有氧、力量和平衡训练可降低老年人跌倒风险。"],
+    ["A","中国疾控中心《中国流感疫苗预防接种技术指南》等：老年人按医嘱接种流感、肺炎球菌、带状疱疹疫苗。"],
+    ["A","原卫生部《老年人跌倒干预技术指南》及老年医学共识：居家适老化改造可有效减少跌倒。"],
+    ["C","生活经验与消费心理：老年阶段适度消费有助营养和生活质量。"],
+    ["B","反诈提示：大额转账延迟决策能显著降低被骗概率。"],
+    ["A","《中国高血压防治指南》《中国2型糖尿病防治指南》：高血压、糖尿病等慢病不可自行停药或减量。"],
+    ["B","老年心理学研究：社交孤立与抑郁、认知下降风险相关。"],
+    ["B","老年健康管理共识：定期检查视力、听力和口腔。"],
+    ["C","出行经验：老年人旅游应选正规旅行社、节奏放缓、带好常用药。"],
+    ["C","家庭关系经验：提前说明带娃边界可减少矛盾和过度劳累。"],
+    ["C","数字生活经验：掌握挂号、支付、打车等常用功能，生活更方便。"],
+  ],
+  s70:[
+    ["A","老年医学与公共卫生共识：跌倒是我国 65 岁以上老年人伤害死亡的首位原因，应避免爬高、搬重物等高风险活动。"],
+    ["B","康复医学共识：扶手、防滑、坐便椅等适老化改造能减少意外。"],
+    ["B","老年营养共识：充足优质蛋白、少量多餐有助预防肌少症和营养不良。"],
+    ["C","应急管理常识：重要证件和联系人信息应让家人知道位置。"],
+    ["B","安宁疗护伦理与《民法典》相关规定：可提前表达医疗意愿。"],
+    ["B","老年心理学研究：保持社交和日常活动有助心理健康。"],
+    ["B","反诈提示：老年人是保健品、理财、中奖类诈骗的重点目标。"],
+    ["B","老年医学与康复共识：吞咽障碍会增加误吸和肺炎风险。"],
+    ["B","康复医学共识：拐杖、助行器、助听器有助安全与沟通。"],
+    ["B","长期护理保险与养老服务政策：照护安排宜提前了解和商量。"],
+    ["C","老年健康常识：规律作息、适度活动、晒太阳有益身心。"],
+  ]
+};
+
+/* ===== 关键条目的可点击出处（官方机构入口 / 公开指南） ===== */
+const SOURCE_LINKS = {
+  s18:{0:["健康中国行动意见","https://www.gov.cn/zhengce/content/2019-07/15/content_5409492.htm"],2:["社会保险法全文","https://www.gov.cn/guoqing/2021-10/29/content_5647616.htm"],4:["WHO 身体活动指南","https://www.who.int/publications/i/item/9789240015128"]},
+  s25:{4:["民法典全文","http://www.npc.gov.cn/c2/c30834/202006/t20200602_306457.html"],9:["民法典·租赁合同","http://www.npc.gov.cn/c2/c30834/202006/t20200602_306457.html"],10:["劳动合同法","https://flk.npc.gov.cn/"]},
+  s31:{3:["民法典·保证合同","http://www.npc.gov.cn/c2/c30834/202006/t20200602_306457.html"],4:["卫健委·癌症防治","https://www.nhc.gov.cn/"]},
+  s41:{1:["卫健委·慢病防治","https://www.nhc.gov.cn/"],4:["IARC 致癌物分类","https://www.iarc.who.int/"],7:["网信办举报中心","https://www.12377.cn/"],9:["膳食指南 2022","http://dg.cnsoc.org/article/04/x8zaxCk7QQ2wXw9UnNXJ_A.html"]},
+  s51:{0:["社会保险法全文","https://www.gov.cn/guoqing/2021-10/29/content_5647616.htm"],5:["民法典·继承编","http://www.npc.gov.cn/c2/c30834/202006/t20200602_306457.html"],9:["卫健委·慢病防治","https://www.nhc.gov.cn/"],11:["网信办举报中心","https://www.12377.cn/"]},
+  s61:{0:["WHO 身体活动指南","https://www.who.int/publications/i/item/9789240015128"],1:["中国疾控中心","https://www.chinacdc.cn/"],2:["卫健委·防跌倒","https://www.nhc.gov.cn/"],4:["网信办举报中心","https://www.12377.cn/"],5:["卫健委·慢病防治","https://www.nhc.gov.cn/"]},
+  s70:{0:["卫健委·老年健康","https://www.nhc.gov.cn/"]}
+};
+/* ===== 每条“什么情况下不适用”（与条目顺序一一对应） ===== */
+const NOT_FIT = {
+  s18:[
+    "轮班或长期失眠的人：先按医生建议调整作息，别硬套固定时间。",
+    "从事有准入门槛职业的人（医护、教师、会计）：先拿证，再谈通用技能。",
+    "学生和自由职业者：按学校或灵活就业政策参保，别照搬职工社保。",
+    "已有高息负债的人：先还债，这阶段别再新增任何分期。",
+    "有严重关节病或心脏病的人：先问医生选低冲击运动，别硬凑时长。",
+    "走手艺、技工路线的人：证书不是必需，先把手上功夫练熟。",
+    "家里只靠你一份收入的人：试错要设金额和时间上限。",
+    "需要维护必要人脉的场合：该花的社交钱别省成孤岛。",
+    "住集体宿舍、没有厨房的人：先从备餐和外卖选择入手。",
+    "已确诊颈腰椎疾病的人：先就医评估，别照网上的动作自己练。",
+    "收入极低或正在还债的人：三个账户可以先简化成一个。",
+    "有医生、律师等专业信息源时：以专业意见为准，别只靠自查。"
+  ],
+  s25:[
+    "有高息负债的人：先还债，应急金可以先降到 1 个月开销。",
+    "家里急需现金的人（如父母重病）：先保收入，成长可以缓一缓。",
+    "已有慢病、需要专科随访的人：按专科方案复查，别只做基础体检。",
+    "本金很少、又完全不懂投资的人：先只做存款，别急着学进阶。",
+    "双方经济独立、金额又很小的情况：说清楚就行，不必事事备注。",
+    "三年内要买房或有其他大额支出的人：这笔钱别拿去定投。",
+    "工作靠强关系的人（家族企业、销售）：先练边界，别一刀切断。",
+    "岗位明确禁止使用外部工具的人：先确认合规，别违规操作。",
+    "刚入职半年内的人：先把本职做扎实，别频繁出去面试。",
+    "住家里或单位宿舍的人：这部分可以跳过，重点看押金和合同条款。",
+    "已创业或做个体户的人：重点看合同和税务，劳动法保护范围不同。",
+    "从不用信用卡和网贷的人：保持就好，重点防身份被冒用。"
+  ],
+  s31:[
+    "身体或家庭已经出问题的人：可以先辞，但先算清现金能撑多久。",
+    "工作地点很不稳定、或准备换城市的人：先租后买，别急着上车。",
+    "已确诊重大疾病的人：先确认能否投保，别隐瞒病史硬买。",
+    "对方是直系亲属、金额又很小的情况：可以帮，但写清是赠与还是借款。",
+    "有明确家族史的人：筛查要更早更密，别照搬通用年龄。",
+    "独居且无近亲的人：清单交给可信朋友或律师保管。",
+    "孩子已有明显发育或心理问题的人：先做专业评估，别只靠陪伴。",
+    "主业已严重超时的人：先保主业和睡眠，副业往后放。",
+    "遇到违法要求的人（做假账、造假资料）：别站队，先留证据想退路。",
+    "一方完全无收入的家庭：先保证基本生活费，再谈各自零花钱。",
+    "父母有退休金和医保的人：重点谈照护分工，不只谈钱。",
+    "单位配发设备并有 IT 管理的人：按公司规定操作，别私自装工具。",
+    "孩子确有特长和兴趣的人：该投入就投入，别为省钱耽误。"
+  ],
+  s41:[
+    "资产规模大或有专业投顾的人：另做规划，别只按通用原则。",
+    "更年期症状明显的人：去妇科或内分泌就诊，别当成忍忍就过。",
+    "自己养老钱还不够的人：先补自己，别急着给子女掏空。",
+    "已有认知下降迹象的人：先就医评估，别只靠自学。",
+    "有酒精依赖的人：别只靠推酒局，需要专业戒酒支持。",
+    "家庭资产很简单的人（只有工资卡）：一页纸就够，不必复杂。",
+    "子女已完全独立的人：可以停掉补贴，把钱转成自己的保障。",
+    "已经被骗过多次的人：除了知识，还要和家人建立转账确认机制。",
+    "在体制内或稳定岗位的人：B 计划可以是技能储备，不必急着跳。",
+    "已确诊高血压、糖尿病的人：按医嘱调整，别只靠生活方式。",
+    "疼痛还伴麻木、无力的人：先做影像和专科评估，别只做理疗。",
+    "缴费年限已足够的人：重点算养老金替代率，别重复补缴。"
+  ],
+  s51:[
+    "已办理退休的人：核对待遇核定单，重点看医保年限够不够。",
+    "房贷利率较高的人：先比较提前还款和理财收益，别盲目全还。",
+    "子女经济困难的人：可以帮，但别动自己的医疗备用金。",
+    "身体受限的人：选低强度爱好（书法、园艺、合唱），别硬拼体力。",
+    "视力或认知下降的人：让家人陪着设置，别自己乱点链接。",
+    "家庭关系复杂的人：遗嘱建议公证，并明确告知执行人。",
+    "问题已影响生活的人（看不清、听不清）：尽快配镜或助听器，别拖。",
+    "已经完全退休的人：这部分可跳过，重点看兴趣和社交。",
+    "已离婚或丧偶的人：重点重建自己的生活圈，别急着找伴。",
+    "在吃中药或保健品的人：把清单给医生看，防药物相互作用。",
+    "已确定居家养老的人：重点做适老化改造和紧急呼叫设备。",
+    "有人向你推荐“国家养老项目”时：先打 12345 或问子女，别当场签。"
+  ],
+  s61:[
+    "有严重关节病或心脏病的人：先问医生选动作，别硬走硬练。",
+    "正在发热或急性病期的人：痊愈后再接种，别赶时间。",
+    "租房或住养老机构的人：和房东、机构沟通改造，别自己乱装。",
+    "家里有需要长期照护的人：先保住自己的钱和体力。",
+    "已出现记忆问题的人：大额支出让家人陪同，别独自决定。",
+    "刚调整用药的人：按医生安排复查，别自行加减。",
+    "性格内向的人：小范围固定聚会也算，不必勉强热闹。",
+    "已戴助听器或假牙的人：按验配师建议定期维护。",
+    "有严重慢病的人：出行前问医生，别报高强度团。",
+    "和子女教育理念冲突大的人：先谈清边界，别边带边吵。",
+    "完全不会用智能机的人：从打电话、视频、挂号三件事开始。"
+  ],
+  s70:[
+    "已经跌倒过的人：先做评估和康复，别只靠小心点。",
+    "与子女同住的人：改造要全家商量，别只改自己房间。",
+    "有肾病或糖尿病的人：蛋白质摄入按医生建议，别盲目多吃。",
+    "独居的老人：信息交给社区和一位亲属，双份保存。",
+    "家人意见不一致的情况：先把意愿写下来，请医生见证。",
+    "行动不便的人：线上社交和上门探访也算，别硬撑出门。",
+    "遇到上门推销的人：不签字、不付款，先打电话给子女。",
+    "已经出现呛咳的人：尽快做吞咽评估，调整食物性状。",
+    "有认知障碍的人：选简单耐用的辅具，别买复杂器械。",
+    "子女在外地的人：提前了解当地居家养老和紧急呼叫服务。",
+    "睡眠差的老人：先排查疾病和用药，别靠保健品。"
+  ]
+};
+
+const TAG_LABELS = {free:"不花钱", quick:"马上能做", long:"长期坚持", major:"人生大事", avoid:"避坑"};
+const stageWrap = document.getElementById("stages");
+const nav = document.getElementById("ageNav");
+let totalItems = 0;
+
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+STAGES.forEach((st) => {
+  const link = document.createElement("a");
+  link.href = "#" + st.id;
+  link.textContent = st.range.replace(" 岁", "") + " " + st.name;
+  link.dataset.target = st.id;
+  nav.appendChild(link);
+
+  const sec = document.createElement("section");
+  sec.className = "stage";
+  sec.id = st.id;
+  sec.dataset.min = st.min;
+  sec.dataset.max = st.max;
+
+  const head = document.createElement("div");
+  head.className = "stage-head";
+  head.innerHTML =
+    '<div class="stage-num">' + st.num + '</div>' +
+    '<div>' +
+      '<div class="stage-kicker"><span>' + esc(st.range) + ' · ' + esc(st.name) + '</span><span class="you-badge">你在这里</span></div>' +
+      '<h2>' + esc(st.name) + '：' + esc(st.thesis.split("。")[0]) + '。</h2>' +
+      '<p class="stage-thesis">' + esc(st.thesis) + '</p>' +
+    '</div>';
+  sec.appendChild(head);
+
+  const brief = document.createElement("div");
+  brief.className = "stage-brief";
+  brief.innerHTML =
+    '<div class="brief"><b>阶段要务</b><span>' + esc(st.brief.task) + '</span></div>' +
+    '<div class="brief"><b>钱怎么安排</b><span>' + esc(st.brief.money) + '</span></div>' +
+    '<div class="brief"><b>健康重点</b><span>' + esc(st.brief.health) + '</span></div>';
+  sec.appendChild(brief);
+
+  const grid = document.createElement("div");
+  grid.className = "cards";
+  st.items.forEach((it, ii) => {
+    totalItems++;
+    const card = document.createElement("article");
+    card.className = "card";
+    const evInfo = EVIDENCE[st.id][ii] || ["C","生活经验与常识，因人而异。"];
+    const naText = (NOT_FIT[st.id] && NOT_FIT[st.id][ii]) || "没有特别的例外，按自己的情况调整强度即可。";
+    card.dataset.tags = it.tags.join(" ");
+    if (evInfo[0] === "A") card.dataset.tags += " evA";
+
+    const idx = String(ii + 1).padStart(2, "0");
+    const tagsHtml = it.tags.map(t => '<span class="tag t-' + t + '">' + TAG_LABELS[t] + '</span>').join("");
+    const stepsHtml = it.steps.map(s => '<li>' + esc(s) + '</li>').join("");
+    const evBadge = '<span class="ev ev-' + evInfo[0].toLowerCase() + '" title="证据等级 ' + evInfo[0] + '">证据 ' + evInfo[0] + '</span>';
+    const src = (SOURCE_LINKS[st.id] || {})[ii];
+    const basisLink = src
+      ? '<a class="basis-link" href="' + src[1] + '" target="_blank" rel="noopener">出处·' + esc(src[0]) + ' ↗</a>'
+      : '';
+    card.id = st.id + "-" + ii;
+
+    card.innerHTML =
+      '<div class="card-top">' +
+        '<span class="card-idx">' + idx + '</span>' +
+        '<h3>' + esc(it.t) + '</h3>' +
+        evBadge +
+        '<span class="rate">性价比 ' + esc(it.rate) + '</span>' +
+      '</div>' +
+      '<div class="exchange">' +
+        '<div class="ex cost"><span class="ex-label">花掉</span><span class="ex-text">' + esc(it.cost) + '</span></div>' +
+        '<span class="ex-arrow">→</span>' +
+        '<div class="ex gain"><span class="ex-label">换回</span><span class="ex-text">' + esc(it.gain) + '</span></div>' +
+      '</div>' +
+      '<p class="block-title">为什么值</p>' +
+      '<p class="why">' + esc(it.why) + '</p>' +
+      '<p class="basis"><b>依据</b>' + esc(evInfo[1]) + basisLink + '</p>' +
+      '<p class="block-title">具体怎么做</p>' +
+      '<ol class="steps">' + stepsHtml + '</ol>' +
+      '<p class="tip"><b>避坑提示</b>' + esc(it.tip) + '</p>' +
+      '<p class="na"><b>不适合</b>' + esc(naText) + '</p>' +
+      '<button type="button" class="card-toggle">展开：为什么值 + 怎么做 + 避坑</button>' +
+      '<div class="tags">' + (tagsHtml || '<span class="tag">日常选择</span>') + '</div>';
+    grid.appendChild(card);
+  });
+  sec.appendChild(grid);
+  stageWrap.appendChild(sec);
+});
+document.getElementById("statItems").textContent = totalItems;
+
+/* ===== 筛选 ===== */
+const filterBtns = Array.from(document.querySelectorAll(".fbtn"));
+const allCards = Array.from(document.querySelectorAll(".card"));
+const allStages = Array.from(document.querySelectorAll(".stage"));
+const countEl = document.getElementById("filterCount");
+const emptyTip = document.getElementById("emptyTip");
+
+let activeFilter = "all";
+let searchText = "";
+function applyFilter() {
+  let shown = 0;
+  const kw = searchText.trim().toLowerCase();
+  allCards.forEach(c => {
+    const tagOk = activeFilter === "all" || c.dataset.tags.split(" ").includes(activeFilter);
+    const textOk = !kw || c.textContent.toLowerCase().includes(kw);
+    const ok = tagOk && textOk;
+    c.classList.toggle("hide", !ok);
+    if (ok) shown++;
+  });
+  allStages.forEach(s => {
+    const has = s.querySelectorAll(".card:not(.hide)").length > 0;
+    s.style.display = has ? "" : "none";
+  });
+  countEl.textContent = (kw ? "搜索到 " : "显示 ") + shown + " / " + totalItems + " 条";
+  emptyTip.classList.toggle("show", shown === 0);
+  /* 搜索时自动展开命中的卡片，避免只看到标题看不到内容 */
+  if (kw) allCards.forEach(c => { if (!c.classList.contains("hide")) setCardOpen(c, true); });
+}
+filterBtns.forEach(b => b.addEventListener("click", () => {
+  filterBtns.forEach(x => { x.classList.remove("on"); x.setAttribute("aria-pressed", "false"); });
+  b.classList.add("on");
+  b.setAttribute("aria-pressed", "true");
+  activeFilter = b.dataset.filter;
+  applyFilter();
+}));
+const searchInput = document.getElementById("searchInput");
+searchInput.addEventListener("input", () => { searchText = searchInput.value || ""; applyFilter(); });
+applyFilter();
+
+/* ===== 手机端折叠长卡（桌面端始终展开） ===== */
+function setCardOpen(card, open) {
+  card.classList.toggle("collapsed", !open);
+  const btn = card.querySelector(".card-toggle");
+  if (btn) {
+    btn.textContent = open ? "收起" : "展开：为什么值 + 怎么做 + 避坑";
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", (open ? "收起" : "展开") + "「" + (card.querySelector("h3") ? card.querySelector("h3").textContent.trim() : "") + "」的内容");
+  }
+}
+allCards.forEach(c => setCardOpen(c, false));
+stageWrap.addEventListener("click", e => {
+  const btn = e.target.closest(".card-toggle");
+  if (!btn) return;
+  const card = btn.closest(".card");
+  setCardOpen(card, card.classList.contains("collapsed"));
+});
+const expandAllBtn = document.getElementById("expandAll");
+function syncExpandLabel() {
+  const anyCollapsed = allCards.some(c => c.classList.contains("collapsed"));
+  expandAllBtn.textContent = anyCollapsed ? "展开全部" : "收起全部";
+}
+expandAllBtn.addEventListener("click", () => {
+  const anyCollapsed = allCards.some(c => c.classList.contains("collapsed"));
+  allCards.forEach(c => setCardOpen(c, anyCollapsed));
+  syncExpandLabel();
+});
+const printAllBtn = document.getElementById("printAll");
+if (printAllBtn) printAllBtn.addEventListener("click", () => {
+  allCards.forEach(c => setCardOpen(c, true));
+  syncExpandLabel();
+  window.print();
+});
+stageWrap.addEventListener("click", syncExpandLabel);
+syncExpandLabel();
+
+/* ===== 回到顶部 ===== */
+const backTop = document.getElementById("backTop");
+window.addEventListener("scroll", () => {
+  backTop.classList.toggle("show", window.scrollY > 700);
+}, {passive:true});
+backTop.addEventListener("click", () => window.scrollTo({top:0, behavior:"smooth"}));
+
+/* ===== 年龄定位 ===== */
+const ageInput = document.getElementById("ageInput");
+function locateAge() {
+  const v = parseInt(ageInput.value, 10);
+  if (!v || v < 1 || v > 120) { ageInput.focus(); return; }
+  allStages.forEach(s => s.classList.remove("you"));
+  let target = allStages[allStages.length - 1];
+  for (const s of allStages) {
+    if (v >= Number(s.dataset.min) && v <= Number(s.dataset.max)) { target = s; break; }
+  }
+  if (v < 18) target = allStages[0];
+  target.classList.add("you");
+  target.scrollIntoView({behavior:"smooth", block:"start"});
+}
+document.getElementById("ageGo").addEventListener("click", locateAge);
+ageInput.addEventListener("keydown", e => { if (e.key === "Enter") locateAge(); });
+
+/* ===== 导航高亮 ===== */
+const navLinks = Array.from(nav.querySelectorAll("a"));
+navLinks.forEach(a => a.addEventListener("click", () => {
+  navLinks.forEach(x => x.classList.remove("active"));
+  a.classList.add("active");
+}));
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        navLinks.forEach(x => x.classList.toggle("active", x.dataset.target === en.target.id));
+      }
+    });
+  }, {rootMargin:"-20% 0px -65% 0px", threshold:0});
+  allStages.forEach(s => io.observe(s));
+}
+/* 滚到页面最底部时，高亮最后一个阶段 */
+window.addEventListener("scroll", () => {
+  const doc = document.documentElement;
+  if (window.scrollY + window.innerHeight >= doc.scrollHeight - 60) {
+    const lastId = allStages[allStages.length - 1].id;
+    navLinks.forEach(x => x.classList.toggle("active", x.dataset.target === lastId));
+  }
+}, {passive:true});
+
+/* ===== 年度复盘清单（本地保存） ===== */
+const annualKey = "hb-annual-checklist-v1";
+const annualBoxes = Array.from(document.querySelectorAll("#annualChecks input"));
+function readAnnual() {
+  try { return JSON.parse(localStorage.getItem(annualKey) || "{}"); } catch (e) { return {}; }
+}
+function saveAnnual(obj) {
+  try { localStorage.setItem(annualKey, JSON.stringify(obj)); } catch (e) {}
+}
+function refreshAnnual() {
+  let done = 0;
+  annualBoxes.forEach(b => {
+    const on = b.checked;
+    b.closest(".check-item").classList.toggle("done", on);
+    if (on) done++;
+  });
+  document.getElementById("annualProgress").textContent = "已完成 " + done + " / " + annualBoxes.length + " 项";
+}
+(function initAnnual() {
+  const saved = readAnnual();
+  annualBoxes.forEach(b => { b.checked = !!saved[b.dataset.key]; });
+  refreshAnnual();
+  annualBoxes.forEach(b => b.addEventListener("change", () => {
+    const obj = readAnnual();
+    obj[b.dataset.key] = b.checked;
+    saveAnnual(obj);
+    refreshAnnual();
+  }));
+  const resetBtn = document.getElementById("annualReset");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    annualBoxes.forEach(b => { b.checked = false; });
+    saveAnnual({});
+    refreshAnnual();
+  });
+})();
+
+/* ===== 三个数算一算 ===== */
+const calcCost = document.getElementById("calcCost");
+const calcIncome = document.getElementById("calcIncome");
+const calcYear = document.getElementById("calcYear");
+function fmtYuan(n) {
+  const v = Math.round(n);
+  if (v >= 10000) return v.toLocaleString("zh-CN") + " 元（约 " + (v / 10000).toFixed(v >= 100000 ? 1 : 2).replace(/\.?0+$/, "") + " 万）";
+  return v.toLocaleString("zh-CN") + " 元";
+}
+function setOut(id, text) { document.getElementById(id).textContent = text; }
+function updateCalc() {
+  const cost = parseFloat(calcCost.value);
+  const income = parseFloat(calcIncome.value);
+  const year = parseFloat(calcYear.value);
+  setOut("outEmergency", (cost > 0) ? fmtYuan(cost * 3) + " ~ " + fmtYuan(cost * 6) : "—");
+  setOut("outLoan", (income > 0) ? fmtYuan(income / 3) + " 以内" : "—");
+  setOut("outPremium", (year > 0) ? fmtYuan(year * 0.05) + " ~ " + fmtYuan(year * 0.1) : "—");
+  setOut("outLifeIns", (year > 0) ? fmtYuan(year * 5) + " ~ " + fmtYuan(year * 10) : "—");
+}
+[calcCost, calcIncome, calcYear].forEach(el => el.addEventListener("input", updateCalc));
+updateCalc();
+
+/* ===== 阅读进度条 ===== */
+const readBar = document.getElementById("readBar");
+function updateReadBar() {
+  const doc = document.documentElement;
+  const max = doc.scrollHeight - window.innerHeight;
+  const pct = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+  readBar.style.width = pct.toFixed(1) + "%";
+}
+window.addEventListener("scroll", updateReadBar, {passive:true});
+window.addEventListener("resize", updateReadBar);
+updateReadBar();
+
+/* ===== 30 秒自测 ===== */
+const QUIZ = [
+  {q:"你有至少 3 个月生活费的应急存款吗？", good:"yes",
+   tip:"先攒够 3–6 个月必要开销，放在活期或货币基金里，别锁死。", href:"#s25-0", hrefText:"看应急金条目"},
+  {q:"你每周有 150 分钟以上中等强度运动吗？", good:"yes",
+   tip:"每周 5 次快走 30 分钟，再加 2 次力量训练，是最便宜的“续命”。", href:"#s18-4", hrefText:"看运动条目"},
+  {q:"你最近一次体检在 1 年以内吗？", good:"yes",
+   tip:"按年龄做基础体检，别等项目越多越好，重点做该做的。", href:"#checkup", hrefText:"看按年龄体检清单"},
+  {q:"除医保外，你有百万医疗险或意外险至少一份吗？", good:"yes",
+   tip:"先给家庭经济支柱配齐医疗险和意外险，再考虑其他。", href:"#s31-2", hrefText:"看保险配置条目"},
+  {q:"你的重要账号开了二次验证，且密码不重复吗？", good:"yes",
+   tip:"先改微信、支付宝、邮箱、网银密码，能开二次验证的都开。", href:"#s31-11", hrefText:"看账号安全条目"},
+  {q:"过去一年，你有过被“高收益、免费课、限时促销”打动而冲动花大钱吗？", good:"no",
+   tip:"大额支出强制隔夜再决定；承诺高收益还保本的，基本是骗局。", href:"#anti", hrefText:"看反面清单"},
+  {q:"遇到陌生链接、转账或“共享屏幕”要求，你会先挂断再核实吗？", good:"yes",
+   tip:"陌生链接不点、共享屏幕不开、转账前先打电话核实本人。", href:"#s41-7", hrefText:"看反诈条目"},
+  {q:"你清楚自己社保、公积金的缴费情况和断缴风险吗？", good:"yes",
+   tip:"每月看一次社保缴费记录，换工作别让医保断缴。", href:"#s18-2", hrefText:"看社保条目"},
+  {q:"最近一个月，你经常失眠、情绪低落，或对以前喜欢的事提不起兴趣吗？", good:"no",
+   tip:"持续两周以上就去正规医院精神心理科，别硬扛；也可拨 12356。", href:"#topics", hrefText:"看心理与成瘾专题"},
+  {q:"如果明天失业，你能立刻说出自己每月必要开销是多少吗？", good:"yes",
+   tip:"用年度复盘里的“三个数”算一遍：必要开销、家庭收入、年收入。", href:"#annual", hrefText:"去算三个数"}
+];
+
+const quizBox = document.getElementById("quizBox");
+const QUIZ_KEY = "hb-quiz-result-v1";
+
+let quizStage = "profile";
+let profile = {age:"", family:"", job:""};
+let quizIdx = 0, quizScore = 0, quizMisses = [];
+let currentResult = null;
+
+const FAMILY_OPTS = ["", "单身/未婚", "恋爱/同居", "已婚未育", "已婚已育", "其他"];
+const JOB_OPTS = ["", "在职上班", "自由职业/个体", "学生", "全职家庭", "已退休"];
+
+function optionHtml(list, val) {
+  return list.map(o => '<option value="' + o + '"' + (o === val ? " selected" : "") + '>' + (o || "请选择（可不填）") + '</option>').join("");
+}
+function readSavedResult() {
+  try {
+    const d = JSON.parse(localStorage.getItem(QUIZ_KEY) || "null");
+    if (d && typeof d.score === "number" && Array.isArray(d.misses)) return d;
+  } catch (e) {}
+  return null;
+}
+function saveResult(d) {
+  try { localStorage.setItem(QUIZ_KEY, JSON.stringify(d)); return true; } catch (e) { return false; }
+}
+function stageForAge(age) {
+  if (!age) return null;
+  if (age <= 24) return {id:"s18", label:"18–24 岁起步期"};
+  if (age <= 30) return {id:"s25", label:"25–30 岁探索期"};
+  if (age <= 40) return {id:"s31", label:"31–40 岁爬坡期"};
+  if (age <= 50) return {id:"s41", label:"41–50 岁守成期"};
+  if (age <= 60) return {id:"s51", label:"51–60 岁转型期"};
+  if (age <= 70) return {id:"s61", label:"61–70 岁享受期"};
+  return {id:"s70", label:"71 岁以上安稳期"};
+}
+function jobTip(job) {
+  return {
+    "在职上班":"确认劳动合同、社保和公积金都在正常缴纳，工资条和聊天记录留好。",
+    "自由职业/个体":"确认医保、养老没有断缴；收入分三份：生活费、应急金、税费。",
+    "学生":"把睡眠、运动和防骗三件事先练成习惯，比急着赚钱更值。",
+    "全职家庭":"给自己留一笔独立应急金，了解当地灵活就业参保政策。",
+    "已退休":"重点做防跌倒、防诈骗和慢病复查，别碰高息理财。"
+  }[job] || "";
+}
+function familyTip(family) {
+  return {
+    "已婚未育":"和伴侣对一次账：应急金、保险受益人、双方父母养老分工。",
+    "已婚已育":"保险先保大人后保孩子；教育金量力而行，别挤占应急金。"
+  }[family] || "";
+}
+
+function renderProfile() {
+  const saved = readSavedResult();
+  let savedHtml = "";
+  if (saved && saved.at) {
+    savedHtml = '<div class="last-result"><span>上次结果：' + saved.score + ' / 10 分 · ' + esc(saved.at) + '</span><button type="button" id="quizShowLast">查看上次结果</button></div>';
+  }
+  quizBox.innerHTML = savedHtml +
+    '<div class="q-progress"><span>开始前，先认识一下</span><span>约 30 秒</span></div>' +
+    '<div class="q-bar"><i style="width:0"></i></div>' +
+    '<form class="q-form" id="quizForm">' +
+      '<label>你的年龄<input id="qpAge" type="number" min="12" max="100" placeholder="例如 28" value="' + esc(profile.age || "") + '"></label>' +
+      '<div class="q-form-row">' +
+        '<label>婚育情况<select id="qpFamily">' + optionHtml(FAMILY_OPTS, profile.family || "") + '</select></label>' +
+        '<label>目前状态<select id="qpJob">' + optionHtml(JOB_OPTS, profile.job || "") + '</select></label>' +
+      '</div>' +
+      '<button type="submit" class="btn-mini q-start">开始自测 →</button>' +
+    '</form>' +
+    '<p class="q-hint">不填也能测；填了会按年龄和身份给更准的建议。数据只存在本机浏览器。</p>';
+
+  const form = document.getElementById("quizForm");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const ageVal = parseInt(document.getElementById("qpAge").value, 10);
+    profile = {
+      age: (ageVal && ageVal >= 12 && ageVal <= 100) ? String(ageVal) : "",
+      family: document.getElementById("qpFamily").value || "",
+      job: document.getElementById("qpJob").value || ""
+    };
+    quizStage = "q"; quizIdx = 0; quizScore = 0; quizMisses = [];
+    renderQuiz();
+  });
+  const showLast = document.getElementById("quizShowLast");
+  if (showLast) showLast.addEventListener("click", () => {
+    const d = readSavedResult();
+    if (d) renderQuizResult(d);
+  });
+}
+
+function renderQuiz() {
+  if (quizStage === "profile") { renderProfile(); return; }
+  if (quizIdx >= QUIZ.length) {
+    currentResult = {
+      score: quizScore,
+      misses: quizMisses.map(m => ({tip:m.tip, href:m.href, hrefText:m.hrefText})),
+      profile: Object.assign({}, profile),
+      at: new Date().toLocaleDateString("zh-CN")
+    };
+    renderQuizResult(currentResult);
+    return;
+  }
+  const item = QUIZ[quizIdx];
+  const pct = Math.round(quizIdx / QUIZ.length * 100);
+  quizBox.innerHTML =
+    '<div class="q-progress"><span>第 ' + (quizIdx + 1) + ' / ' + QUIZ.length + ' 题</span><span>已得 ' + quizScore + ' 分</span></div>' +
+    '<div class="q-bar"><i style="width:' + pct + '%"></i></div>' +
+    '<p class="q-text">' + item.q + '</p>' +
+    '<div class="q-opts">' +
+      '<button type="button" class="q-opt" data-ans="yes">是 / 有</button>' +
+      '<button type="button" class="q-opt" data-ans="no">否 / 没有</button>' +
+    '</div>' +
+    '<p class="q-hint">凭第一反应选，结果只保存在当前浏览器，不上传。</p>';
+  quizBox.querySelectorAll(".q-opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const val = btn.dataset.ans;
+      if (val === item.good) quizScore++;
+      else quizMisses.push(item);
+      quizIdx++;
+      renderQuiz();
+    });
+  });
+}
+
+function renderQuizResult(d) {
+  const score = d.score;
+  const misses = d.misses || [];
+  const pf = d.profile || {};
+  const who = [pf.age ? pf.age + " 岁" : "", pf.family || "", pf.job || ""].filter(Boolean).join(" · ");
+
+  let tier, desc;
+  if (score >= 9) {
+    tier = "底盘很稳";
+    desc = "你的基本功已经超过大多数人。接下来重点不是“再省钱”，而是把优势变成长期复利：保持体检、持续学习、别乱加杠杆。";
+  } else if (score >= 6) {
+    tier = "有短板，补 2–3 处就稳了";
+    desc = "整体不错，但有几处一戳就漏。优先修下面列出的前 2–3 条，不用一次全改。";
+  } else {
+    tier = "先补底盘，别急着上杠杆";
+    desc = "现在最值钱的不是投资、不是跳槽，而是先把应急金、健康、保障和防骗这四块补齐。";
+  }
+
+  const missHtml = misses.length
+    ? '<p class="block-title" style="margin:10px 0 4px;">最该先补的短板</p><ul class="result-list">' + misses.slice(0, 5).map(m =>
+        '<li>' + m.tip + ' <a class="qjump" href="' + m.href + '" style="color:var(--green);border-bottom:1px dashed rgba(45,86,66,.5);white-space:nowrap;">' + m.hrefText + ' →</a></li>'
+      ).join("") + '</ul>'
+    : '<p class="result-desc">没有发现明显短板。保持住，别在顺的时候给自己加太多杠杆。</p>';
+
+  /* 30 天行动清单：按缺失项 + 年龄阶段 + 身份生成 */
+  const st = stageForAge(parseInt(pf.age, 10));
+  const plan = [];
+  if (misses[0]) plan.push({w:"第 1 周", text:misses[0].tip, href:misses[0].href, hrefText:misses[0].hrefText});
+  else plan.push({w:"第 1 周", text:"核对一次每月必要开销，确认应急金够不够 3–6 个月。", href:"#annual", hrefText:"去算三个数"});
+
+  if (misses[1]) plan.push({w:"第 2 周", text:misses[1].tip, href:misses[1].href, hrefText:misses[1].hrefText});
+  else {
+    const ft = familyTip(pf.family) || jobTip(pf.job);
+    if (ft) plan.push({w:"第 2 周", text:ft, href:"#topics", hrefText:"看专题补遗"});
+    else plan.push({w:"第 2 周", text:"用年度复盘清单过一遍，把没做到的那几项补上。", href:"#annual", hrefText:"去年度复盘"});
+  }
+
+  if (misses[2]) plan.push({w:"第 3 周", text:misses[2].tip, href:misses[2].href, hrefText:misses[2].hrefText});
+  else if (st) plan.push({w:"第 3 周", text:"你处在「" + st.label + "」，读完这个阶段的要务，挑 1 条这周开始做。", href:"#" + st.id, hrefText:"去看 " + st.label});
+  else plan.push({w:"第 3 周", text:"挑一条“半小时内能做到”的建议，今天就开始做。", href:"#stages", hrefText:"去挑一条"});
+
+  const planHtml = '<p class="block-title" style="margin:10px 0 4px;">30 天行动清单（一次只做一件）</p><ul class="plan">' +
+    plan.map(p => '<li><b>' + p.w + '</b>' + p.text + ' <a class="qjump" href="' + p.href + '">' + p.hrefText + ' →</a></li>').join("") +
+    '</ul>';
+
+  quizBox.innerHTML =
+    '<div class="q-result show">' +
+      '<div class="result-top"><span class="result-score">' + score + '<small> / 10 分</small></span></div>' +
+      '<div class="result-tier">' + tier + '</div>' +
+      (who ? '<p class="result-who">' + esc(who) + ' · 测于 ' + esc(d.at || "") + '</p>' : (d.at ? '<p class="result-who">测于 ' + esc(d.at) + '</p>' : '')) +
+      '<p class="result-desc">' + desc + '</p>' +
+      missHtml +
+      planHtml +
+      '<div class="result-actions">' +
+        '<button type="button" class="btn-mini" id="quizAgain">重新测一次</button>' +
+        '<button type="button" class="btn-mini ghost" id="quizSave">保存到本机</button>' +
+        '<button type="button" class="btn-mini ghost" id="quizPrint">打印 / 存 PDF</button>' +
+      '</div>' +
+    '</div>';
+
+  document.getElementById("quizAgain").addEventListener("click", () => {
+    quizStage = "profile"; quizIdx = 0; quizScore = 0; quizMisses = [];
+    renderQuiz();
+  });
+  const saveBtn = document.getElementById("quizSave");
+  saveBtn.addEventListener("click", () => {
+    saveBtn.textContent = saveResult(d) ? "已保存到本机" : "保存失败（浏览器限制）";
+  });
+  const printBtn = document.getElementById("quizPrint");
+  printBtn.addEventListener("click", () => {
+    document.body.classList.add("print-result");
+    window.print();
+  });
+}
+
+window.addEventListener("afterprint", () => document.body.classList.remove("print-result"));
+
+/* 点击结果里的跳转会先清掉可能挡住目标的筛选 */
+quizBox.addEventListener("click", e => {
+  const a = e.target.closest(".qjump");
+  if (!a) return;
+  const sel = a.getAttribute("href");
+  if (!sel || sel.charAt(0) !== "#") return;
+  const el = document.getElementById(sel.slice(1));
+  if (!el) return;
+  e.preventDefault();
+  if (el.classList.contains("card") && el.classList.contains("hide")) {
+    activeFilter = "all"; searchText = ""; searchInput.value = "";
+    filterBtns.forEach(x => x.classList.toggle("on", x.dataset.filter === "all"));
+    applyFilter();
+  }
+  setTimeout(() => {
+    if (el.classList.contains("card") && typeof setCardOpen === "function") setCardOpen(el, true);
+    el.scrollIntoView({behavior:"smooth", block: el.classList.contains("card") ? "center" : "start"});
+    el.classList.add("flash");
+    setTimeout(() => el.classList.remove("flash"), 1900);
+  }, 60);
+});
+
+renderQuiz();
+</script>
+</body>
+</html>
